@@ -136,3 +136,12 @@
 | PSY – Gangnam Style | PSY - GANGNAM STYLE (Audio) | PSY | 4:13 | https://www.youtube.com/watch?v=4pJx72N-x6k |
 | BTS – Dynamite | BTS (방탄소년단) - DYNAMITE (Official Audio) | Nightly | 3:21 | https://www.youtube.com/watch?v=OiMWFojB9Ok |
 | BLACKPINK – DDU-DU DDU-DU | [Full Audio] BLACKPINK - 뚜두뚜두 (DDU-DU DDU-DU) | YG Family Tube | 3:35 | https://www.youtube.com/watch?v=pYKPJl1PIIw |
+
+## Uzbekistan
+
+| Song | Matched video | Channel | Length | Link |
+|---|---|---|---|---|
+| Шоколадка Чикита (Remix) | шоколадка чикита Remix | remix Музыка Bass musik | 3:09 | https://www.youtube.com/watch?v=NTiUAOxvcwo |
+| VIA Marokand – Shokoladim | VIA Marokand - Shokoladim | RizaNovaUZ | 5:17 | https://www.youtube.com/watch?v=0AYgj3gxya8 |
+| Ulug'bek Yulchiyev – Mast ayladi | Ulug'bek Yulchiyev - Mast ayladi (MOOD) | ULUG’BEK YULCHIYEV | 2:45 | https://www.youtube.com/watch?v=Xu3T6jM1uYw |
+| Asilbek Amanulloh – Boylama | Asilbek Amanulloh - Boylama | Asilbek Amanulloh | 4:20 | https://www.youtube.com/watch?v=HODnaDQ-ikQ |

@@ -1,6 +1,50 @@
 {
- "蔡依林 Jolin Tsai – 舞娘": {"url": "https://www.youtube.com/watch?v=XBgO7xnoVJw", "title": "蔡依林 - 舞孃", "channel": "JOLIN 蔡依林", "duration": 222},
- "Asake – Sungba": {"url": "https://www.youtube.com/watch?v=5A-CjKOQWvg", "title": "Asake - Sungba (Official Video)", "channel": "ASAKE", "duration": 194},
- "Teddy Afro – Tikur Sew": {"url": "https://www.youtube.com/watch?v=xKrw9LIkAeU", "title": "Teddy Afro - Tikur Sew", "channel": "TeddyAfroVEVO", "duration": 596},
- "An attan track (search \"Afghan attan\" and pick a clean studio recording)": {"url": "https://www.youtube.com/watch?v=OivMaH-YcYI", "title": "Sorosh Moheb - Mast Attan", "channel": "SoroshMohebVEVO", "duration": 533}
+ "蔡依林 Jolin Tsai – 舞娘": {
+  "url": "https://www.youtube.com/watch?v=XBgO7xnoVJw",
+  "title": "蔡依林 - 舞孃",
+  "channel": "JOLIN 蔡依林",
+  "duration": 222
+ },
+ "Asake – Sungba": {
+  "url": "https://www.youtube.com/watch?v=5A-CjKOQWvg",
+  "title": "Asake - Sungba (Official Video)",
+  "channel": "ASAKE",
+  "duration": 194
+ },
+ "Teddy Afro – Tikur Sew": {
+  "url": "https://www.youtube.com/watch?v=xKrw9LIkAeU",
+  "title": "Teddy Afro - Tikur Sew",
+  "channel": "TeddyAfroVEVO",
+  "duration": 596
+ },
+ "An attan track (search \"Afghan attan\" and pick a clean studio recording)": {
+  "url": "https://www.youtube.com/watch?v=OivMaH-YcYI",
+  "title": "Sorosh Moheb - Mast Attan",
+  "channel": "SoroshMohebVEVO",
+  "duration": 533
+ },
+ "Шоколадка Чикита (Remix)": {
+  "url": "https://www.youtube.com/watch?v=NTiUAOxvcwo",
+  "title": "шоколадка чикита Remix",
+  "channel": "remix Музыка Bass musik",
+  "duration": 189
+ },
+ "VIA Marokand – Shokoladim": {
+  "url": "https://www.youtube.com/watch?v=0AYgj3gxya8",
+  "title": "VIA Marokand - Shokoladim",
+  "channel": "RizaNovaUZ",
+  "duration": 317
+ },
+ "Ulug'bek Yulchiyev – Mast ayladi": {
+  "url": "https://www.youtube.com/watch?v=Xu3T6jM1uYw",
+  "title": "Ulug'bek Yulchiyev - Mast ayladi (MOOD)",
+  "channel": "ULUG’BEK YULCHIYEV",
+  "duration": 165
+ },
+ "Asilbek Amanulloh – Boylama": {
+  "url": "https://www.youtube.com/watch?v=HODnaDQ-ikQ",
+  "title": "Asilbek Amanulloh - Boylama",
+  "channel": "Asilbek Amanulloh",
+  "duration": 260
+ }
 }

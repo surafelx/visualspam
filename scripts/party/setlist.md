@@ -120,3 +120,9 @@
 - [ ] PSY – Gangnam Style
 - [ ] BTS – Dynamite
 - [ ] BLACKPINK – DDU-DU DDU-DU
+
+## Uzbekistan
+- [ ] Шоколадка Чикита (Remix)
+- [ ] VIA Marokand – Shokoladim
+- [ ] Ulug'bek Yulchiyev – Mast ayladi
+- [ ] Asilbek Amanulloh – Boylama
