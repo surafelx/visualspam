@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Party song sorter</title>
+<style>
+:root {
+  --surface: #ffffff; --surface-2: #f5f5f4; --line: #e2e2e0;
+  --text: #1c1c1c; --text-2: #6b6b6b; --accent: #257de0;
+  --c1: #257de0; --c2: #f47230; --c3: #00b894; --c4: #f2a600;
+  --c5: #ee7fac; --c6: #008a17; --c7: #6a4ce2; --c8: #ec4647; --c0: #9a9a9a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --surface: #191919; --surface-2: #242424; --line: #383838;
+    --text: #efefef; --text-2: #9c9c9c; --accent: #338ced;
+    --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05;
+    --c5: #e24d8b; --c6: #0aac23; --c7: #9887ef; --c8: #eb6263; --c0: #777777;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, "Segoe UI", sans-serif; background: var(--surface); color: var(--text); }
+header { padding: 20px 24px 12px; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+h2 { font-size: 14px; margin: 0 0 8px; }
+p { margin: 0; }
+.muted { color: var(--text-2); }
+main { padding: 0 24px 60px; }
+button, select, input { font: inherit; color: inherit; }
+button { background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: default; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+select, input[type=text], input[type=number], input[type=search] { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.bar .grow { flex: 1; }
+#status { min-height: 20px; }
+.panel { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 14px 0; }
+.empty { padding: 40px 16px; text-align: center; border: 1px dashed var(--line); border-radius: 8px; }
+.stats { display: flex; flex-wrap: wrap; gap: 24px; }
+.stat b { display: block; font-size: 20px; font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0 0; padding: 0; list-style: none; }
+.legend li { display: flex; align-items: center; gap: 6px; }
+.dot { width: 10px; height: 10px; border-radius: 3px; flex: none; display: inline-block; }
+#strip { display: flex; gap: 2px; height: 34px; margin-top: 10px; }
+#strip div { min-width: 2px; border-radius: 3px; cursor: pointer; }
+#strip div:hover { outline: 2px solid var(--text); outline-offset: 1px; }
+#tip { position: fixed; pointer-events: none; background: var(--text); color: var(--surface); padding: 6px 9px; border-radius: 6px; font-size: 12px; max-width: 320px; display: none; z-index: 5; }
+.axis { display: flex; justify-content: space-between; font-size: 12px; margin-top: 4px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+th { font-weight: 600; font-size: 12px; color: var(--text-2); position: sticky; top: 0; background: var(--surface); cursor: pointer; white-space: nowrap; user-select: none; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.skip td { opacity: .5; }
+tr.playing td { background: var(--surface-2); }
+td.name { max-width: 380px; }
+td.name .file { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+td.name .match { font-size: 12px; }
+.play { width: 32px; padding: 4px 0; }
+.bpm { width: 78px; text-align: right; }
+.mini { padding: 2px 6px; font-size: 12px; }
+.note { width: 100%; min-width: 120px; }
+.rate { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.rate button { border: 0; border-radius: 0; background: transparent; padding: 4px 8px; }
+.rate button.on { background: var(--text); color: var(--surface); }
+.cat { display: flex; align-items: center; gap: 6px; }
+.gaps td, .gaps th { padding: 4px 8px; }
+details summary { cursor: pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Party song sorter</h1>
+  <p class="muted">Open your songs folder, check the group, tempo and rating of each song, then save playlists or sorted folders for the mixer. Nothing leaves this computer.</p>
+</header>
+<main>
+  <div class="bar">
+    <button class="primary" id="open">Open songs folder</button>
+    <input type="file" id="fallback" webkitdirectory multiple hidden>
+    <button id="analyse" disabled>Measure tempo</button>
+    <span class="grow"></span>
+    <button id="save" disabled>Save lists into folder</button>
+    <button id="copy" disabled>Copy songs into group folders</button>
+  </div>
+  <p id="status" class="muted"></p>
+
+  <div id="empty" class="empty muted">No folder open yet. Use Chrome or Edge so the app can save files back into the folder.</div>
+
+  <div id="loaded" hidden>
+    <div class="panel">
+      <div class="stats" id="stats"></div>
+    </div>
+
+    <div class="panel">
+      <h2>The night in tempo order</h2>
+      <p class="muted">Your mixer plays slowest to fastest. Each block is one song, sized by its length and coloured by group. Skipped songs are left out.</p>
+      <div id="strip"></div>
+      <div class="axis muted"><span id="axis-l"></span><span id="axis-r"></span></div>
+      <ul class="legend" id="legend"></ul>
+      <details style="margin-top:12px">
+        <summary>Longest wait for each group</summary>
+        <table class="gaps" style="width:auto;margin-top:8px"><thead><tr><th>Group</th><th class="num">Songs</th><th class="num">Total time</th><th class="num">Longest wait</th></tr></thead><tbody id="gaps"></tbody></table>
+      </details>
+    </div>
+
+    <div class="bar">
+      <input type="search" id="q" placeholder="Search songs">
+      <select id="fcat"></select>
+      <select id="frate">
+        <option value="">Any rating</option><option value="must">Must play</option><option value="ok">OK</option><option value="skip">Skip</option>
+      </select>
+      <span class="grow"></span>
+      <input type="text" id="newcat" placeholder="New group name" size="16">
+      <button id="addcat">Add group</button>
+    </div>
+
+    <table>
+      <thead><tr>
+        <th></th>
+        <th data-sort="file">Song</th>
+        <th data-sort="category">Group</th>
+        <th data-sort="bpm" class="num">Tempo (BPM)</th>
+        <th data-sort="energy" class="num" title="1 = calm, 5 = intense, compared with the other songs in this folder">Energy</th>
+        <th data-sort="duration" class="num">Length</th>
+        <th data-sort="rating">Rating</th>
+        <th>Note</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+<audio id="player"></audio>
+<div id="tip"></div>
+
+<script src="catalog.js"></script>
+<script>
+"use strict";
+const AUDIO = /\.(mp3|m4a|aac|wav|flac|ogg|opus|webm)$/i;
+const BASE_CATS = ["Everyone", "Africa", "Arabic & Maghreb", "Afghan & Persian", "Bollywood", "East Asia", "Central Asia", "Balkan & Turkish"];
+const UNSORTED = "Unsorted";
+const STATE_FILE = "party-classification.json";
+const $ = id => document.getElementById(id);
+
+let songs = [];            // {file, handle|blob, category, matched, bpm, energy, duration, rating, note, raw}
+let dir = null;            // writable folder handle, when the browser gives one
+let extraCats = [];
+let sortKey = "file", sortDir = 1;
+let playing = null;
+
+/* ---------- matching file names to known songs ---------- */
+const NOISE = new Set("official video audio lyrics lyric music hd hq 4k mv ft feat featuring remastered version clip officiel the and a mp3".split(" "));
+function tokens(s) {
+  return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    .replace(/['’`]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim().split(" ").filter(Boolean);
+}
+const CATALOG = (window.CATALOG || []).map(e => ({
+  ...e,
+  artistT: tokens(e.artist).filter(t => !NOISE.has(t)),
+  titlesT: e.titles.map(t => tokens(t)).filter(t => t.length),
+  ytT: tokens(e.yt).filter(t => !NOISE.has(t)),
+}));
+function matchSong(fileName) {
+  const set = new Set(tokens(fileName.replace(AUDIO, "")));
+  const joined = [...set].join(" ");
+  let best = null, bestScore = 0;
+  for (const e of CATALOG) {
+    let score = 0;
+    if (e.ytT.length >= 2 && e.ytT.every(t => set.has(t))) score = 100 + e.ytT.length;
+    for (const tt of e.titlesT) {
+      if (!tt.every(t => set.has(t) || joined.includes(t))) continue;
+      const artistHits = e.artistT.filter(t => set.has(t)).length;
+      const chars = tt.join("").length;
+      if (!artistHits && !(tt.length >= 2 && chars >= 8) && e.artistT.length) continue;
+      score = Math.max(score, artistHits * 10 + chars);
+    }
+    if (score > bestScore) { bestScore = score; best = e; }
+  }
+  return best;
+}
+
+/* ---------- tempo and loudness from the audio ---------- */
+const RATE = 11025, HOP = 64;
+async function measure(blob) {
+  const ctx = new OfflineAudioContext(1, 1, RATE);
+  const buf = await ctx.decodeAudioData(await blob.arrayBuffer());
+  const x = buf.getChannelData(0);
+  const duration = buf.duration;
+  // Use up to 90 seconds from the body of the song, past any intro.
+  const want = Math.min(x.length, 90 * RATE);
+  const start = Math.max(0, Math.min(x.length - want, Math.floor(x.length * 0.3)));
+  const frames = Math.floor(want / HOP);
+  const env = new Float32Array(frames);
+  let prev = 0, sumSq = 0;
+  for (let f = 0; f < frames; f++) {
+    let e = 0;
+    const o = start + f * HOP;
+    for (let i = 0; i < HOP; i++) { const v = x[o + i]; e += v * v; }
+    sumSq += e;
+    const l = Math.log(1e-7 + e);
+    env[f] = Math.max(0, l - prev);   // rises in loudness = note and drum hits
+    prev = l;
+  }
+  env[0] = 0;
+  let mean = 0;
+  for (let f = 0; f < frames; f++) mean += env[f];
+  mean /= frames || 1;
+  for (let f = 0; f < frames; f++) env[f] -= mean;
+
+  const fps = RATE / HOP;
+  const ac = lag => {
+    const a = Math.floor(lag), b = lag - a;
+    let s = 0;
+    for (let i = 0; i + a + 1 < frames; i++) s += env[i] * (env[i + a] * (1 - b) + env[i + a + 1] * b);
+    return s / (frames - a);
+  };
+  let bestBpm = 0, bestScore = -Infinity;
+  for (let bpm = 60; bpm <= 190; bpm += 0.5) {
+    const lag = fps * 60 / bpm;
+    const prior = Math.exp(-0.5 * Math.pow(Math.log2(bpm / 115) / 0.7, 2));  // party music clusters near 100-130
+    const score = (ac(lag) + 0.5 * ac(lag * 2) + 0.25 * ac(lag * 4)) * prior;
+    if (score > bestScore) { bestScore = score; bestBpm = bpm; }
+  }
+  // fine search around the winner
+  let fine = bestBpm, fineScore = -Infinity;
+  for (let bpm = bestBpm - 0.5; bpm <= bestBpm + 0.5; bpm += 0.05) {
+    const lag = fps * 60 / bpm;
+    const s = ac(lag) + 0.5 * ac(lag * 2) + 0.25 * ac(lag * 4) + 0.125 * ac(lag * 8);
+    if (s > fineScore) { fineScore = s; fine = bpm; }
+  }
+  return { bpm: Math.round(fine * 10) / 10, duration, raw: { rms: Math.sqrt(sumSq / (frames * HOP || 1)), pulse: mean } };
+}
+// Energy is a 1-5 rank inside this folder, from loudness, how busy the hits are and tempo.
+function rankEnergy() {
+  const done = songs.filter(s => s.raw && s.bpm);
+  if (done.length < 5) { done.forEach(s => s.energy = s.energy || 3); return; }
+  const z = key => {
+    const v = done.map(key), m = v.reduce((a, b) => a + b, 0) / v.length;
+    const sd = Math.sqrt(v.reduce((a, b) => a + (b - m) ** 2, 0) / v.length) || 1;
+    return v.map(n => (n - m) / sd);
+  };
+  const a = z(s => Math.log(s.raw.rms + 1e-6)), b = z(s => s.raw.pulse), c = z(s => s.bpm);
+  const scored = done.map((s, i) => [s, a[i] + b[i] + 0.6 * c[i]]).sort((p, q) => p[1] - q[1]);
+  scored.forEach(([s], i) => { if (!s.energyManual) s.energy = 1 + Math.min(4, Math.floor(i * 5 / scored.length)); });
+}
+
+/* ---------- loading ---------- */
+function cats() { return [...BASE_CATS, ...extraCats, UNSORTED]; }
+function catColor(c) {
+  const i = BASE_CATS.indexOf(c);
+  return i >= 0 ? `var(--c${i + 1})` : "var(--c0)";
+}
+function status(t) { $("status").textContent = t; }
+
+$("open").onclick = async () => {
+  if (window.showDirectoryPicker) {
+    try {
+      dir = await showDirectoryPicker({ mode: "readwrite" });
+    } catch (e) { return; }
+    const files = [];
+    for await (const [name, h] of dir.entries()) if (h.kind === "file") files.push({ name, handle: h });
+    await load(files);
+  } else {
+    $("fallback").click();
+  }
+};
+$("fallback").onchange = async e => {
+  dir = null;
+  const files = [...e.target.files].filter(f => !f.webkitRelativePath || f.webkitRelativePath.split("/").length === 2)
+    .map(f => ({ name: f.name, blob: f }));
+  await load(files);
+};
+
+async function load(files) {
+  let saved = {};
+  const stateEntry = files.find(f => f.name === STATE_FILE);
+  if (stateEntry) {
+    try {
+      const blob = stateEntry.blob || await stateEntry.handle.getFile();
+      const data = JSON.parse(await blob.text());
+      extraCats = (data.groups || []).filter(c => !BASE_CATS.includes(c) && c !== UNSORTED);
+      for (const s of data.songs || []) saved[s.file] = s;
+    } catch (e) { /* unreadable file: start fresh */ }
+  }
+  songs = files.filter(f => AUDIO.test(f.name)).sort((a, b) => a.name.localeCompare(b.name)).map(f => {
+    const old = saved[f.name];
+    const m = matchSong(f.name);
+    return {
+      file: f.name, handle: f.handle, blob: f.blob,
+      matched: m ? m.name : "",
+      category: old ? old.group : (m ? m.category : UNSORTED),
+      bpm: old ? old.bpm : null, energy: old ? old.energy : null, energyManual: old ? !!old.energyManual : false,
+      duration: old ? old.duration : null, rating: old ? old.rating : "ok", note: old ? old.note : "", raw: old ? old.raw : null,
+    };
+  });
+  for (const s of songs) if (!cats().includes(s.category)) extraCats.push(s.category);
+  $("empty").hidden = true; $("loaded").hidden = false;
+  $("analyse").disabled = !songs.length;
+  $("save").disabled = !songs.length;
+  $("copy").disabled = !songs.length || !dir;
+  $("save").textContent = dir ? "Save lists into folder" : "Download lists";
+  const known = songs.filter(s => s.matched).length;
+  status(`${songs.length} songs found, ${known} recognised from the set list.` + (dir ? "" : " This browser can't write to the folder, so lists will be downloaded instead."));
+  render();
+}
+async function blobOf(s) { return s.blob || await s.handle.getFile(); }
+
+$("analyse").onclick = async () => {
+  const todo = songs.filter(s => !s.bpm || !s.raw);
+  $("analyse").disabled = true;
+  let failed = 0;
+  for (let i = 0; i < todo.length; i++) {
+    const s = todo[i];
+    status(`Measuring tempo ${i + 1} of ${todo.length}: ${s.file}`);
+    try {
+      const r = await measure(await blobOf(s));
+      s.bpm = r.bpm; s.duration = r.duration; s.raw = r.raw;
+    } catch (e) { failed++; }
+    if (i % 4 === 3) { rankEnergy(); render(); }
+  }
+  rankEnergy(); render();
+  $("analyse").disabled = false;
+  status(todo.length ? `Tempo measured for ${todo.length - failed} songs.` + (failed ? ` ${failed} could not be read.` : "") + " Tempo is an estimate: fix any that look half or double with the ÷2 and ×2 buttons." : "Every song already has a tempo.");
+};
+
+/* ---------- table ---------- */
+function fmtTime(sec) {
+  if (!sec) return "";
+  sec = Math.round(sec);
+  const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60;
+  return h ? `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}` : `${m}:${String(s).padStart(2, "0")}`;
+}
+function el(tag, props = {}, ...kids) {
+  const n = Object.assign(document.createElement(tag), props);
+  for (const k of kids) n.append(k);
+  return n;
+}
+function visible() {
+  const q = $("q").value.trim().toLowerCase(), fc = $("fcat").value, fr = $("frate").value;
+  const list = songs.filter(s => (!q || s.file.toLowerCase().includes(q) || s.matched.toLowerCase().includes(q) || (s.note || "").toLowerCase().includes(q))
+    && (!fc || s.category === fc) && (!fr || s.rating === fr));
+  const rank = { must: 0, ok: 1, skip: 2 };
+  const val = s => sortKey === "rating" ? rank[s.rating] : sortKey === "file" || sortKey === "category" ? String(s[sortKey]).toLowerCase() : (s[sortKey] ?? Infinity);
+  return list.sort((a, b) => (val(a) < val(b) ? -1 : val(a) > val(b) ? 1 : a.file.localeCompare(b.file)) * sortDir);
+}
+function render() {
+  // filter dropdown
+  const fc = $("fcat"), keep = fc.value;
+  fc.replaceChildren(el("option", { value: "", textContent: "All groups" }), ...cats().map(c => el("option", { value: c, textContent: `${c} (${songs.filter(s => s.category === c).length})` })));
+  fc.value = cats().includes(keep) ? keep : "";
+
+  const rows = $("rows");
+  rows.replaceChildren(...visible().map(s => {
+    const tr = el("tr", { className: (s.rating === "skip" ? "skip " : "") + (playing === s ? "playing" : "") });
+    const play = el("button", { className: "play", textContent: playing === s ? "■" : "▶", title: "Play or stop" });
+    play.onclick = () => toggle(s);
+    const sel = el("select", {}, ...cats().map(c => el("option", { value: c, textContent: c, selected: c === s.category })));
+    sel.onchange = () => { s.category = sel.value; changed(); };
+    const bpm = el("input", { type: "number", className: "bpm", value: s.bpm ?? "", step: "0.1", min: "40", max: "220" });
+    bpm.onchange = () => { s.bpm = parseFloat(bpm.value) || null; rankEnergy(); changed(); };
+    const half = el("button", { className: "mini", textContent: "÷2", title: "Halve the tempo" });
+    const dbl = el("button", { className: "mini", textContent: "×2", title: "Double the tempo" });
+    half.onclick = () => { if (s.bpm) { s.bpm = Math.round(s.bpm * 5) / 10; rankEnergy(); changed(); } };
+    dbl.onclick = () => { if (s.bpm) { s.bpm = Math.round(s.bpm * 20) / 10; rankEnergy(); changed(); } };
+    const en = el("select", {}, el("option", { value: "", textContent: "" }), ...[1, 2, 3, 4, 5].map(n => el("option", { value: n, textContent: n, selected: n === s.energy })));
+    en.onchange = () => { s.energy = parseInt(en.value) || null; s.energyManual = !!s.energy; changed(); };
+    const rate = el("span", { className: "rate" }, ...[["must", "Must"], ["ok", "OK"], ["skip", "Skip"]].map(([v, t]) => {
+      const b = el("button", { textContent: t, className: s.rating === v ? "on" : "" });
+      b.onclick = () => { s.rating = v; changed(); };
+      return b;
+    }));
+    const note = el("input", { type: "text", className: "note", value: s.note || "", placeholder: "e.g. long intro" });
+    note.onchange = () => { s.note = note.value; persist(); };
+    tr.append(
+      el("td", {}, play),
+      el("td", { className: "name" }, el("div", { className: "file", textContent: s.file, title: s.file }), el("div", { className: "match muted", textContent: s.matched ? "Recognised: " + s.matched : "Not in the set list" })),
+      el("td", {}, el("span", { className: "cat" }, el("span", { className: "dot", style: `background:${catColor(s.category)}` }), sel)),
+      el("td", { className: "num" }, bpm, " ", half, " ", dbl),
+      el("td", { className: "num" }, en),
+      el("td", { className: "num", textContent: fmtTime(s.duration) }),
+      el("td", {}, rate),
+      el("td", {}, note));
+    return tr;
+  }));
+  renderSummary();
+}
+function changed() { render(); persist(); }
+document.querySelectorAll("th[data-sort]").forEach(th => th.onclick = () => {
+  const k = th.dataset.sort;
+  if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }
+  render();
+});
+["q", "fcat", "frate"].forEach(id => $(id).oninput = render);
+$("addcat").onclick = () => {
+  const name = $("newcat").value.trim();
+  if (name && !cats().includes(name)) { extraCats.push(name); $("newcat").value = ""; changed(); }
+};
+
+/* ---------- playback ---------- */
+const player = $("player");
+async function toggle(s) {
+  if (playing === s) { player.pause(); playing = null; render(); return; }
+  if (player.src) URL.revokeObjectURL(player.src);
+  player.src = URL.createObjectURL(await blobOf(s));
+  playing = s; render();
+  player.play().catch(() => {});
+}
+player.onended = () => { playing = null; render(); };
+
+/* ---------- summary and tempo-order strip ---------- */
+function inPlay() { return songs.filter(s => s.rating !== "skip"); }
+function tempoOrder() { return inPlay().filter(s => s.bpm).sort((a, b) => a.bpm - b.bpm); }
+function renderSummary() {
+  const live = inPlay();
+  const total = live.reduce((a, s) => a + (s.duration || 0), 0);
+  const noBpm = live.filter(s => !s.bpm).length;
+  const stat = (v, label) => el("div", { className: "stat" }, el("b", { textContent: v }), el("span", { className: "muted", textContent: label }));
+  $("stats").replaceChildren(
+    stat(live.length, "songs in play"),
+    stat(total ? fmtTime(total) : "–", "total length"),
+    stat(songs.filter(s => s.rating === "must").length, "must plays"),
+    stat(songs.filter(s => s.rating === "skip").length, "skipped"),
+    stat(songs.filter(s => s.category === UNSORTED).length, "without a group"),
+    stat(noBpm, "without a tempo"));
+
+  const order = tempoOrder();
+  const strip = $("strip");
+  if (!order.length) {
+    strip.replaceChildren(el("span", { className: "muted", textContent: "Press Measure tempo to see this." }));
+    strip.style.height = "auto";
+    $("axis-l").textContent = $("axis-r").textContent = "";
+  } else {
+    strip.style.height = "";
+    let t = 0;
+    strip.replaceChildren(...order.map(s => {
+      const at = t; t += s.duration || 200;
+      const d = el("div", { style: `flex:${s.duration || 200} 1 0;background:${catColor(s.category)}` });
+      d.onmousemove = e => showTip(e, `${s.matched || s.file}\n${s.category} · ${s.bpm} BPM · starts about ${fmtTime(at)} in`);
+      d.onmouseleave = hideTip;
+      d.onclick = () => { $("q").value = s.file.replace(AUDIO, ""); $("fcat").value = ""; $("frate").value = ""; render(); };
+      return d;
+    }));
+    $("axis-l").textContent = `Start · ${order[0].bpm} BPM`;
+    $("axis-r").textContent = `${order[order.length - 1].bpm} BPM · ${fmtTime(t)}`;
+  }
+  $("legend").replaceChildren(...cats().filter(c => songs.some(s => s.category === c)).map(c =>
+    el("li", {}, el("span", { className: "dot", style: `background:${catColor(c)}` }), `${c} (${live.filter(s => s.category === c).length})`)));
+
+  // longest stretch of the night with no song from each group
+  const gaps = $("gaps");
+  const end = order.reduce((a, s) => a + (s.duration || 200), 0);
+  gaps.replaceChildren(...cats().filter(c => order.some(s => s.category === c)).map(c => {
+    let t = 0, last = 0, worst = 0, n = 0, time = 0;
+    for (const s of order) {
+      const d = s.duration || 200;
+      if (s.category === c) { worst = Math.max(worst, t - last); last = t + d; n++; time += d; }
+      t += d;
+    }
+    worst = Math.max(worst, end - last);
+    return el("tr", {}, el("td", {}, el("span", { className: "cat" }, el("span", { className: "dot", style: `background:${catColor(c)}` }), c)),
+      el("td", { className: "num", textContent: n }), el("td", { className: "num", textContent: fmtTime(time) }), el("td", { className: "num", textContent: fmtTime(worst) || "0:00" }));
+  }));
+}
+function showTip(e, text) {
+  const tip = $("tip");
+  tip.style.whiteSpace = "pre-line"; tip.textContent = text; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 12, innerWidth - 330) + "px"; tip.style.top = e.clientY + 16 + "px";
+}
+function hideTip() { $("tip").style.display = "none"; }
+
+/* ---------- saving ---------- */
+function stateJson() {
+  return JSON.stringify({
+    groups: cats(),
+    songs: songs.map(s => ({ file: s.file, song: s.matched, group: s.category, bpm: s.bpm, energy: s.energy, energyManual: s.energyManual, duration: s.duration, rating: s.rating, note: s.note, raw: s.raw })),
+  }, null, 1);
+}
+function csv() {
+  const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  return "﻿" + [["File", "Song", "Group", "BPM", "Energy", "Length (s)", "Rating", "Note"].join(","),
+    ...songs.map(s => [q(s.file), q(s.matched), q(s.category), s.bpm ?? "", s.energy ?? "", s.duration ? Math.round(s.duration) : "", s.rating, q(s.note)].join(","))].join("\r\n");
+}
+function m3u(list) {
+  return "#EXTM3U\r\n" + list.map(s => `#EXTINF:${Math.round(s.duration || -1)},${s.matched || s.file.replace(AUDIO, "")}\r\n${s.file}`).join("\r\n") + "\r\n";
+}
+function safe(name) { return name.replace(/[\\/:*?"<>|]/g, "-").trim(); }
+function outputs() {
+  const byTempo = (a, b) => (a.bpm ?? 999) - (b.bpm ?? 999);
+  const live = inPlay().slice().sort(byTempo);
+  const out = { [STATE_FILE]: stateJson(), "party-classification.csv": csv(), "playlist - all by tempo.m3u": m3u(live) };
+  const must = live.filter(s => s.rating === "must");
+  if (must.length) out["playlist - must plays.m3u"] = m3u(must);
+  for (const c of cats()) {
+    const l = live.filter(s => s.category === c);
+    if (l.length) out[`playlist - ${safe(c)}.m3u`] = m3u(l);
+  }
+  return out;
+}
+async function writeFile(folder, name, data) {
+  const h = await folder.getFileHandle(name, { create: true });
+  const w = await h.createWritable();
+  await w.write(data); await w.close();
+}
+let persistTimer = null;
+function persist() {          // keep the folder's copy of your choices up to date
+  if (!dir) return;
+  clearTimeout(persistTimer);
+  persistTimer = setTimeout(() => writeFile(dir, STATE_FILE, stateJson()).catch(() => {}), 800);
+}
+$("save").onclick = async () => {
+  const out = outputs(), names = Object.keys(out);
+  try {
+    if (dir) {
+      for (const n of names) await writeFile(dir, n, out[n]);
+      status(`Saved ${names.length} files into the folder: the classification (JSON and CSV) and ${names.length - 2} playlists.`);
+    } else {
+      for (const n of names) {
+        const a = el("a", { href: URL.createObjectURL(new Blob([out[n]])), download: n });
+        a.click(); await new Promise(r => setTimeout(r, 150));
+      }
+      status(`Downloaded ${names.length} files. Move them into the songs folder so the playlists can find the songs.`);
+    }
+  } catch (e) { status("Could not save: " + e.message); }
+};
+$("copy").onclick = async () => {
+  if (!dir) return;
+  $("copy").disabled = true;
+  try {
+    const root = await dir.getDirectoryHandle("sorted", { create: true });
+    let n = 0;
+    for (const s of songs) {
+      const folder = await root.getDirectoryHandle(s.rating === "skip" ? "_skipped" : safe(s.category), { create: true });
+      status(`Copying ${++n} of ${songs.length}: ${s.file}`);
+      await writeFile(folder, s.file, await blobOf(s));
+    }
+    status(`Copied ${n} songs into the "sorted" folder, one folder per group. The originals were not moved.`);
+  } catch (e) { status("Could not copy: " + e.message); }
+  $("copy").disabled = false;
+};
+</script>
+</body>
+</html>
