@@ -141,7 +141,7 @@
 
 | Song | Matched video | Channel | Length | Link |
 |---|---|---|---|---|
-| Шоколадка Чикита (Remix) | шоколадка чикита Remix | remix Музыка Bass musik | 3:09 | https://www.youtube.com/watch?v=NTiUAOxvcwo |
-| VIA Marokand – Shokoladim | VIA Marokand - Shokoladim | RizaNovaUZ | 5:17 | https://www.youtube.com/watch?v=0AYgj3gxya8 |
+| SeeyA – Chocolata | SEYA - Chocolata (Official Video) | Reveral Music | 3:09 | https://www.youtube.com/watch?v=Fw8eqWKCC2k |
+| Valy – Let's Dance | Valy - Lets Dance OFFICIAL VIDEO | Avang Music | 4:13 | https://www.youtube.com/watch?v=HjLh41jcN8E |
 | Ulug'bek Yulchiyev – Mast ayladi | Ulug'bek Yulchiyev - Mast ayladi (MOOD) | ULUG’BEK YULCHIYEV | 2:45 | https://www.youtube.com/watch?v=Xu3T6jM1uYw |
 | Asilbek Amanulloh – Boylama | Asilbek Amanulloh - Boylama | Asilbek Amanulloh | 4:20 | https://www.youtube.com/watch?v=HODnaDQ-ikQ |

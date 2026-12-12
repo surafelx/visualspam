@@ -23,18 +23,6 @@
   "channel": "SoroshMohebVEVO",
   "duration": 533
  },
- "Шоколадка Чикита (Remix)": {
-  "url": "https://www.youtube.com/watch?v=NTiUAOxvcwo",
-  "title": "шоколадка чикита Remix",
-  "channel": "remix Музыка Bass musik",
-  "duration": 189
- },
- "VIA Marokand – Shokoladim": {
-  "url": "https://www.youtube.com/watch?v=0AYgj3gxya8",
-  "title": "VIA Marokand - Shokoladim",
-  "channel": "RizaNovaUZ",
-  "duration": 317
- },
  "Ulug'bek Yulchiyev – Mast ayladi": {
   "url": "https://www.youtube.com/watch?v=Xu3T6jM1uYw",
   "title": "Ulug'bek Yulchiyev - Mast ayladi (MOOD)",
@@ -46,5 +34,17 @@
   "title": "Asilbek Amanulloh - Boylama",
   "channel": "Asilbek Amanulloh",
   "duration": 260
+ },
+ "SeeyA – Chocolata": {
+  "url": "https://www.youtube.com/watch?v=Fw8eqWKCC2k",
+  "title": "SEYA - Chocolata (Official Video)",
+  "channel": "Reveral Music",
+  "duration": 189
+ },
+ "Valy – Let's Dance": {
+  "url": "https://www.youtube.com/watch?v=HjLh41jcN8E",
+  "title": "Valy - Lets Dance OFFICIAL VIDEO",
+  "channel": "Avang Music",
+  "duration": 253
  }
 }

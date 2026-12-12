@@ -122,7 +122,7 @@
 - [ ] BLACKPINK – DDU-DU DDU-DU
 
 ## Uzbekistan
-- [ ] Шоколадка Чикита (Remix)
-- [ ] VIA Marokand – Shokoladim
+- [ ] SeeyA – Chocolata
+- [ ] Valy – Let's Dance
 - [ ] Ulug'bek Yulchiyev – Mast ayladi
 - [ ] Asilbek Amanulloh – Boylama
