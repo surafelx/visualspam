@@ -56,6 +56,10 @@ header .sp{flex:1}
 .tr.cued .st{color:var(--warn)}
 .tr.played{opacity:.42}
 .tr.error .st{color:#ff5a5a}
+  .tr.sel{box-shadow:inset 0 0 0 1px #fff}
+.deck .phones.on{background:var(--c);color:#000}
+#ctl{font-size:12px;color:var(--dim);max-width:340px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ctl.ok{color:var(--ok)}
 .tr.over{box-shadow:inset 0 2px 0 var(--ok)}
 .tr .act{display:flex;gap:4px;justify-content:flex-end}
 .tr .act button{padding:2px 8px;font-size:12px}
@@ -72,6 +76,7 @@ body.drag #lib{outline:2px dashed var(--ok)}
   <button id="addFiles">+ Add files</button>
   <input id="pickFolder" type="file" webkitdirectory multiple hidden>
   <input id="pickFiles" type="file" accept="audio/*,.mp3,.m4a,.aac,.wav,.flac,.ogg,.opus,.mp4,.webm" multiple hidden>
+  <button id="midiBtn" title="Connect a DDJ-400 (or re-scan)">Controller</button><span id="ctl">no controller</span><span class="mono" id="midimon" style="font-size:11px;color:var(--dim)"></span>
   <span class="sp"></span>
   <span class="mono" id="clock">set 0:00:00</span>
   <div id="meter"><i></i></div>
@@ -119,11 +124,24 @@ const AC=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'play
 const master=AC.createGain(),limiter=AC.createDynamicsCompressor(),analyser=AC.createAnalyser();
 limiter.threshold.value=-4;limiter.knee.value=4;limiter.ratio.value=14;limiter.attack.value=0.003;limiter.release.value=0.2;
 analyser.fftSize=1024;
-master.connect(limiter);limiter.connect(analyser);analyser.connect(AC.destination);
+master.channelCount=2;master.channelCountMode='explicit';
+master.connect(limiter);limiter.connect(analyser);
+// DDJ-400 sound card: channels 1-2 = master out, 3-4 = headphones. Used when it is the system output device.
+const cueBus=AC.createGain(),phCue=AC.createGain(),phMaster=AC.createGain();let phones=false;
+cueBus.channelCount=2;cueBus.channelCountMode='explicit';
+if(AC.destination.maxChannelCount>=4){try{
+  AC.destination.channelCount=4;AC.destination.channelCountMode='explicit';AC.destination.channelInterpretation='discrete';
+  const mg=AC.createChannelMerger(4),s1=AC.createChannelSplitter(2),s2=AC.createChannelSplitter(2),hp=AC.createGain();
+  hp.channelCount=2;hp.channelCountMode='explicit';
+  analyser.connect(s1);s1.connect(mg,0,0);s1.connect(mg,1,1);
+  analyser.connect(phMaster);phMaster.connect(hp);cueBus.connect(phCue);phCue.connect(hp);hp.connect(s2);s2.connect(mg,0,2);s2.connect(mg,1,3);
+  mg.connect(AC.destination);phones=true;
+}catch(e){console.warn('4ch output failed',e);analyser.connect(AC.destination)}}else analyser.connect(AC.destination);
+function setPhMix(v){phCue.gain.value=Math.cos(v*Math.PI/2);phMaster.gain.value=Math.sin(v*Math.PI/2)}setPhMix(0.5);
 addEventListener('pointerdown',()=>{if(AC.state!=='running')AC.resume()},true);
 
 function makeDeck(i){
-  const d={i,name:'AB'[i],el:new Audio(),track:null,ready:false,failed:false,glide:false,eq:{low:0,mid:0,high:0},loadTok:0,url:null,root:$('#deck'+i)};
+  const d={i,name:'AB'[i],el:new Audio(),track:null,ready:false,failed:false,glide:false,vol:1,userTrim:1,cueOn:false,jogT:0,jogBase:1,eq:{low:0,mid:0,high:0},loadTok:0,url:null,root:$('#deck'+i)};
   const el=d.el;el.preload='auto';el.preservesPitch=true;el.webkitPreservesPitch=true;el.mozPreservesPitch=true;
   d.src=AC.createMediaElementSource(el);
   d.trim=AC.createGain();
@@ -131,15 +149,16 @@ function makeDeck(i){
   d.mid=AC.createBiquadFilter();d.mid.type='peaking';d.mid.frequency.value=1000;d.mid.Q.value=0.7;
   d.high=AC.createBiquadFilter();d.high.type='highshelf';d.high.frequency.value=4500;
   d.filt=AC.createBiquadFilter();d.filt.type='lowpass';d.filt.frequency.value=20000;d.filt.Q.value=0.7;
+  d.ufilt=AC.createBiquadFilter();d.ufilt.type='lowpass';d.ufilt.frequency.value=22000;d.ufilt.Q.value=1;d.cue=AC.createGain();d.cue.gain.value=0;
   d.fader=AC.createGain();d.xf=AC.createGain();d.xf.gain.value=i===0?1:0;
-  d.src.connect(d.trim);d.trim.connect(d.low);d.low.connect(d.mid);d.mid.connect(d.high);d.high.connect(d.filt);d.filt.connect(d.fader);d.fader.connect(d.xf);d.xf.connect(master);
+  d.src.connect(d.trim);d.trim.connect(d.low);d.low.connect(d.mid);d.mid.connect(d.high);d.high.connect(d.filt);d.filt.connect(d.ufilt);d.ufilt.connect(d.fader);d.ufilt.connect(d.cue);d.cue.connect(cueBus);d.fader.connect(d.xf);d.xf.connect(master);
   el.addEventListener('error',()=>{if(!el.getAttribute('src'))return;if(d.track){d.track.state='error';if(d===S.live)d.failed=true;else{d.track=null;d.ready=false;renderQueue();ensureNext()}}});
   d.root.innerHTML=`
     <div class="top"><span class="tag">${d.name}</span><span class="title">—</span><span class="badge"></span></div>
     <canvas width="900" height="128"></canvas>
     <div class="nums mono"><span class="pos">0:00</span><span><b class="bpm">–</b> bpm</span><span class="rem">-0:00</span></div>
     <div class="row">
-      <button class="play">PLAY</button><button class="cue" title="Back to the start of the song">CUE</button>
+      <button class="play">PLAY</button><button class="cue" title="Back to the start of the song">CUE</button><button class="phones" title="Send this deck to the headphones (needs the DDJ-400 as output device)">PHONES</button>
       <label>Vol <input class="vol" type="range" min="0" max="1" step="0.01" value="1"></label>
       <label>Tempo <input class="tempo" type="range" min="0.9" max="1.1" step="0.001" value="1" title="Double-click to reset"></label>
     </div>
@@ -149,10 +168,12 @@ function makeDeck(i){
       <label>High <input data-eq="high" type="range" min="-26" max="6" step="0.5" value="0"></label>
     </div>`;
   const q=s=>d.root.querySelector(s);
-  d.ui={title:q('.title'),badge:q('.badge'),cv:q('canvas'),pos:q('.pos'),rem:q('.rem'),bpm:q('.bpm'),play:q('.play'),tempo:q('.tempo')};
+  d.ui={title:q('.title'),badge:q('.badge'),cv:q('canvas'),pos:q('.pos'),rem:q('.rem'),bpm:q('.bpm'),play:q('.play'),cue:q('.cue'),phones:q('.phones'),vol:q('.vol'),tempo:q('.tempo')};
   q('.play').onclick=()=>{if(!d.track||!d.ready)return;if(!S.live){goLive(d);return}if(el.paused)el.play().catch(()=>{});else el.pause()};
   q('.cue').onclick=()=>{if(d.track&&d.ready)el.currentTime=d.track.an?d.track.an.startAt:0};
-  q('.vol').oninput=e=>d.fader.gain.setTargetAtTime(+e.target.value,AC.currentTime,0.02);
+  q('.vol').oninput=e=>{d.vol=+e.target.value;d.fader.gain.setTargetAtTime(d.vol,AC.currentTime,0.02)};
+  d.ui.phones.onclick=()=>{d.cueOn=!d.cueOn;d.cue.gain.setTargetAtTime(d.cueOn?1:0,AC.currentTime,0.01);d.ui.phones.classList.toggle('on',d.cueOn)};
+  if(!phones)d.ui.phones.style.display='none';
   d.ui.tempo.oninput=e=>{d.glide=false;el.playbackRate=+e.target.value};
   d.ui.tempo.ondblclick=()=>{d.glide=false;setRate(d,1)};
   d.root.querySelectorAll('[data-eq]').forEach(inp=>{
@@ -164,7 +185,7 @@ function makeDeck(i){
 }
 const decks=[makeDeck(0),makeDeck(1)];
 const other=d=>decks[1-d.i];
-function setRate(d,r){d.el.playbackRate=r;d.ui.tempo.value=r}
+function setRate(d,r){d.el.playbackRate=r;d.jogBase=r;d.ui.tempo.value=r}
 function sched(param,pts){ // pts: [[time,value],...] linear segments from now
   const now=AC.currentTime;param.cancelScheduledValues(0);param.setValueAtTime(pts[0][1],now);
   for(let i=1;i<pts.length;i++)param.linearRampToValueAtTime(pts[i][1],Math.max(now+0.001*i,pts[i][0]));
@@ -278,7 +299,7 @@ function drawQueue(){
     if(!t.an&&!t.anFail)todo++;
     if(t.state==='queued'||t.state==='cued'){cnt++;const d=t.an?t.an.endAt-t.an.startAt:210;left+=S.maxPlay?Math.min(d,S.maxPlay):d}
     if(f&&!t.title.toLowerCase().includes(f))continue;
-    const r=document.createElement('div');r.className='tr '+t.state;r.draggable=true;
+    const r=document.createElement('div');r.className='tr '+t.state+(t===S.sel?' sel':'');r.onclick=()=>{S.sel=t;renderQueue()};r.draggable=true;
     const c=(cls,txt)=>{const e=document.createElement('span');e.className=cls;e.textContent=txt;r.appendChild(e);return e};
     c('n mono',n);c('t',t.title).title=t.file.name;
     c('bpm mono',t.an?(t.an.bpm?t.an.bpm.toFixed(1):'–'):(t.anFail?'?':'…'));c('d mono',t.an?fmt(t.an.dur):'');
@@ -292,7 +313,7 @@ function drawQueue(){
     r.ondragleave=()=>r.classList.remove('over');
     r.ondrop=e=>{if(!dragT||dragT===t)return;e.preventDefault();e.stopPropagation();const m=dragT;dragT=null;S.queue.splice(S.queue.indexOf(m),1);S.queue.splice(S.queue.indexOf(t),0,m);changed()};
     frag.appendChild(r)}
-  list.replaceChildren(frag);
+  list.replaceChildren(frag);if(S.selScroll){S.selScroll=false;const e=list.querySelector('.sel');e&&e.scrollIntoView({block:'nearest'})}
   const L=S.live;if(L&&L.track&&isFinite(L.el.duration))left+=Math.max(0,mixOutAt(L)-L.el.currentTime);
   const end=new Date(Date.now()+left*1000);
   $('#stats').textContent=`${S.queue.length} songs · ${cnt} to go · ${fmt(left)} of music left · runs until ~${String(end.getHours()).padStart(2,'0')}:${String(end.getMinutes()).padStart(2,'0')}`+(todo?` · analysing ${todo}…`:'');
@@ -311,7 +332,7 @@ async function loadDeck(d,t){
   if(tok!==d.loadTok)return;
   if(el.readyState<1&&!el.error)await new Promise(r=>{el.addEventListener('loadedmetadata',r,{once:true});el.addEventListener('error',r,{once:true})});
   if(tok!==d.loadTok||el.error||d.track!==t)return;
-  d.trim.gain.value=t.an?t.an.gain:1;setRate(d,1);
+  d.trim.gain.value=(t.an?t.an.gain:1)*d.userTrim;setRate(d,1);
   d.filt.frequency.cancelScheduledValues(0);d.filt.frequency.value=20000;
   d.low.gain.cancelScheduledValues(0);d.low.gain.value=d.eq.low;
   try{el.currentTime=t.an?t.an.startAt:0}catch(e){}
@@ -388,6 +409,10 @@ function tick(){
   if(L&&!tr){
     const idle=other(L);
     if(L.el.ended||L.failed){if(idle.ready&&idle.track)hardCut(L,idle)}
+    else if(idle.ready&&idle.track&&!idle.el.paused){ // mixing by hand: hand over once the old deck is silent
+      const lv=d=>(d.i?Math.sin(S.x*Math.PI/2):Math.cos(S.x*Math.PI/2))*d.vol;
+      if(lv(idle)>0.5&&lv(L)<0.05){idle.track.state='playing';idle.track.playFrom=idle.el.currentTime;retire(L);S.live=idle;changed()}
+    }
     else if(S.auto&&!L.el.paused&&idle.ready&&idle.track){
       const rem=(mixOutAt(L)-L.el.currentTime)/L.el.playbackRate;
       if(rem<=plan(L,idle).T+0.3)startTransition();
@@ -395,15 +420,15 @@ function tick(){
   }
   if(tr){
     const pr=clamp((AC.currentTime-tr.t0)/tr.T,0,1);$('#xf').value=tr.from.i+(tr.to.i-tr.from.i)*pr;
-    if(tr.p.mode==='blend'&&!tr.to.el.paused&&!tr.from.el.paused&&!tr.from.el.ended){
-      let d=phase(tr.from,tr.p.mA)-phase(tr.to,tr.p.mB);d-=Math.round(d);
+    if(tr.p.mode==='blend'&&!tr.to.el.paused&&!tr.from.el.paused&&!tr.from.el.ended&&!tr.from.jogT&&!tr.to.jogT){
+      let d=phase(tr.from,tr.p.mA)-phase(tr.to,tr.p.mB)-(tr.off||0);d-=Math.round(d);
       const want=tr.p.ratio*(1+(Math.abs(d)<0.012?0:clamp(d*0.5,-0.06,0.06)));
       if(Math.abs(want-tr.to.el.playbackRate)>0.0015)tr.to.el.playbackRate=want;
     }
     if(AC.currentTime>tr.t0+tr.T+1.5)finishTransition(tr);
   }
   for(const d of decks){
-    if(d.glide&&!S.trans){const r=d.el.playbackRate,nr=Math.abs(r-1)<0.0006?1:r+(r<1?0.0005:-0.0005);setRate(d,nr);if(nr===1)d.glide=false}
+    if(d.glide&&!S.trans&&!d.jogT){const r=d.el.playbackRate,nr=Math.abs(r-1)<0.0006?1:r+(r<1?0.0005:-0.0005);setRate(d,nr);if(nr===1)d.glide=false}
     const el=d.el,has=d.track&&d.ready&&isFinite(el.duration);
     d.ui.pos.textContent=has?fmt(el.currentTime):'0:00';d.ui.rem.textContent='-'+(has?fmt(el.duration-el.currentTime):'0:00');
     d.ui.bpm.textContent=d.track&&d.track.an&&d.track.an.bpm?(d.track.an.bpm*el.playbackRate).toFixed(1):'–';
@@ -419,6 +444,7 @@ function tick(){
     else if(!ok)status(idle.track?'Loading next song…':'Last song. Nothing queued after this.');
     else{const p=plan(L,idle),rem=(mixOutAt(L)-L.el.currentTime)/L.el.playbackRate-p.T;
       status((S.auto?(L.el.paused?'Paused':'Next mix in '+fmt(rem)):'Auto DJ off: press MIX NOW')+' · '+(p.mode==='blend'?'blend':'fade'))}}
+  leds();
   $('#clock').textContent='set '+(S.started?fmt((Date.now()-S.started)/1000):'0:00:00');
   if(++tickN%50===0)renderQueue();
 }
@@ -446,8 +472,6 @@ $('#maxplay').onchange=e=>{S.maxPlay=+e.target.value;renderQueue()};
 $('#masterVol').oninput=e=>master.gain.setTargetAtTime(+e.target.value,AC.currentTime,0.02);
 $('#search').oninput=renderQueue;
 $('#xf').oninput=e=>{if(S.trans)return;setX(+e.target.value)};
-$('#xf').onchange=()=>{if(S.trans||!S.live)return;const o=other(S.live);
-  if(o.track&&o.ready&&!o.el.paused&&Math.abs(S.x-o.i)<0.05){o.track.state='playing';o.track.playFrom=o.el.currentTime;retire(S.live);S.live=o;setX(o.i);changed()}};
 $('#addFolder').onclick=()=>$('#pickFolder').click();
 $('#addFiles').onclick=()=>$('#pickFiles').click();
 $('#pickFolder').onchange=$('#pickFiles').onchange=e=>{addFiles([...e.target.files]);e.target.value=''};
@@ -462,7 +486,68 @@ addEventListener('drop',async e=>{if(dragT)return;e.preventDefault();document.bo
 addEventListener('beforeunload',e=>{if(S.live&&!S.live.el.paused){e.preventDefault();e.returnValue=''}});
 let lock=null;async function wake(){try{if(navigator.wakeLock&&!lock){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>lock=null)}}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S.live)wake()});
-window.__mixer={S,decks,AC,analyser};
+
+/* ---------- DDJ-400 (Web MIDI) ---------- */
+const M={out:null,msb:{},last:{},led:{}};
+const ctl=(s,ok)=>{const e=$('#ctl');e.textContent=s;e.title=s;e.classList.toggle('ok',!!ok)};
+function v14(st,cc,val,lsb){const k=st+':'+cc,o=M.msb[k]||(M.msb[k]=[0,0,0]);o[lsb?1:0]=val;if(lsb)o[2]=1;return o[2]?(o[0]*128+o[1])/16383:o[0]/127}
+// soft takeover: a hardware control only grabs a value once it reaches (or crosses) where the software is
+function pick(key,hw,sw,tol){const prev=M.last[key];M.last[key]=hw;return Math.abs(hw-sw)<=tol||(prev!==undefined&&(prev-sw)*(hw-sw)<=0)}
+function jog(d,delta){
+  if(!d.track||!d.ready||!delta)return;
+  if(d.el.paused){try{d.el.currentTime=clamp(d.el.currentTime+delta*0.03,0,d.el.duration||0)}catch(e){}return}
+  if(d.jogT)clearTimeout(d.jogT);else d.jogBase=d.el.playbackRate;
+  d.el.playbackRate=d.jogBase*(1+clamp(delta*0.025,-0.2,0.2));
+  d.jogT=setTimeout(()=>{d.jogT=0;d.el.playbackRate=d.jogBase;const tr=S.trans;
+    if(tr&&tr.p.mode==='blend'&&(d===tr.from||d===tr.to)){const x=phase(tr.from,tr.p.mA)-phase(tr.to,tr.p.mB);tr.off=x-Math.round(x)}},140);
+}
+function hwFilter(d,v){const f=d.ufilt.frequency,now=AC.currentTime,type=v>0.53?'highpass':'lowpass';
+  const hz=v<0.47?20000*Math.pow(0.012,(0.47-v)/0.47):v>0.53?20*Math.pow(300,(v-0.53)/0.47):22000;
+  if(d.ufilt.type!==type){d.ufilt.type=type;f.cancelScheduledValues(0);f.value=hz}else f.setTargetAtTime(hz,now,0.02)}
+function hwEq(d,k,v){const db=v<0.5?-26*(1-v*2):6*(v-0.5)*2,inp=d.root.querySelector('[data-eq="'+k+'"]');inp.value=db;inp.oninput()}
+function browse(n){const f=$('#search').value.trim().toLowerCase(),vis=S.queue.filter(t=>!f||t.title.toLowerCase().includes(f));if(!vis.length)return;
+  S.sel=vis[clamp(vis.indexOf(S.sel)+n,0,vis.length-1)];S.selScroll=true;renderQueue()}
+function onMidi(data){
+  const st=data[0],d1=data[1],d2=data[2],type=st&0xf0,ch=st&0x0f;
+  if(st>=0xf0)return;
+  $('#midimon').textContent=[st,d1,d2].map(x=>(x||0).toString(16).padStart(2,'0')).join(' ').toUpperCase();
+  if(type===0x90){if(!d2)return;
+    if(ch<2){const d=decks[ch];
+      if(d1===0x0B)d.ui.play.onclick();
+      else if(d1===0x0C){if(d!==S.live||d.el.paused)d.ui.cue.onclick()} // never restarts the song the room is hearing
+      else if(d1===0x58)$('#mix').onclick();
+      else if(d1===0x54)d.ui.phones.onclick();
+    }else if(ch===6&&(d1===0x46||d1===0x47||d1===0x41)){if(S.sel)playNext(S.sel)}
+    return}
+  if(type!==0xB0)return;
+  if(ch<2){const d=decks[ch];
+    if(d1>=0x21&&d1<=0x23||d1===0x29){jog(d,(d2-64)*(d1===0x29?4:1));return}
+    const lsb=d1>=0x20&&d1<0x40,cc=lsb?d1-32:d1,v=v14(st,cc,d2,lsb);
+    if(cc===0x00){const r=1+(v-0.5)*0.16;if(pick('t'+ch,r,d.jogT?d.jogBase:d.el.playbackRate,0.006)){d.glide=false;setRate(d,r)}}
+    else if(cc===0x13){d.ui.vol.value=v;d.ui.vol.oninput({target:d.ui.vol})}
+    else if(cc===0x04){d.userTrim=v*2;d.trim.gain.setTargetAtTime((d.track&&d.track.an?d.track.an.gain:1)*d.userTrim,AC.currentTime,0.02)}
+    else if(cc===0x07)hwEq(d,'high',v);else if(cc===0x0B)hwEq(d,'mid',v);else if(cc===0x0F)hwEq(d,'low',v);
+  }else if(ch===6){
+    if(d1===0x40){browse(d2<64?d2:d2-128);return}
+    const lsb=d1>=0x20&&d1<0x40,cc=lsb?d1-32:d1,v=v14(st,cc,d2,lsb);
+    if(cc===0x1F){if(!S.trans&&pick('x',v,S.x,0.08))setX(v)}
+    else if(cc===0x17)hwFilter(decks[0],v);else if(cc===0x18)hwFilter(decks[1],v);
+    else if(cc===0x0C)setPhMix(v);
+  }
+}
+function led(st,note,on){const k=st+':'+note;if(M.led[k]===on)return;M.led[k]=on;if(M.out)try{M.out.send([st,note,on?0x7f:0])}catch(e){}}
+function leds(){if(!M.out)return;decks.forEach(d=>{led(0x90+d.i,0x0B,!d.el.paused);led(0x90+d.i,0x0C,!!(d.track&&d.ready));led(0x90+d.i,0x54,d.cueOn)})}
+async function midiInit(){
+  if(!navigator.requestMIDIAccess){ctl('This browser has no MIDI support. Use Chrome or Edge.');return}
+  try{const acc=await navigator.requestMIDIAccess();
+    const scan=()=>{const names=[];acc.inputs.forEach(i=>{i.onmidimessage=e=>onMidi(e.data);names.push(i.name)});
+      M.out=null;M.led={};acc.outputs.forEach(o=>{if(!M.out||/ddj/i.test(o.name))M.out=o});
+      ctl(names.length?names.join(', ')+(phones?' · headphone cue on':' · no headphone cue (set the DDJ as sound output, then reload)'):'No controller found. Plug it in, close rekordbox, press Controller.',names.length)};
+    scan();acc.onstatechange=scan;
+  }catch(e){ctl('MIDI blocked: '+(e.message||e))}
+}
+$('#midiBtn').onclick=midiInit;midiInit();
+window.__mixer={S,decks,AC,analyser,onMidi};
 </script>
 </body>
 </html>
