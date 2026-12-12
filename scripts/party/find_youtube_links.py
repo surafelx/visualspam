@@ -9,6 +9,7 @@ Writes, next to this script:
   youtube-urls.txt  - one link per line (feed to: yt-dlp -a youtube-urls.txt)
 
 Re-running only searches for songs that have no link yet.
+Links in overrides.json (same shape as .youtube-links.json) replace search results.
 """
 import argparse
 import json
@@ -74,7 +75,8 @@ def main():
     cache_path = HERE / ".youtube-links.json"
     cache = {} if args.fresh or not cache_path.exists() else json.loads(cache_path.read_text("utf-8"))
     songs = list(parse_setlist(args.setlist))
-    todo = [s for _, s in songs if s not in cache]
+    picked = json.loads((HERE / "overrides.json").read_text("utf-8")) if (HERE / "overrides.json").exists() else {}
+    todo = [s for _, s in songs if s not in cache and s not in picked]
     print(f"{len(songs)} songs, {len(todo)} to search")
 
     def work(song):
@@ -92,6 +94,9 @@ def main():
                     "duration": int(r.get("duration") or 0),
                 }
     cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), "utf-8")
+    overrides_path = HERE / "overrides.json"  # hand-picked links win over search
+    if overrides_path.exists():
+        cache.update(json.loads(overrides_path.read_text("utf-8")))
 
     md, urls, missing, section = ["# Party set list: YouTube links", ""], [], [], None
     for sec, song in songs:
