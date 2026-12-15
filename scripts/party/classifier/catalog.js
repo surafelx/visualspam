@@ -6037,6 +6037,294 @@ window.CATALOG = [
 "category": "Everyone"
 },
 {
+"name": "Saad Lamjarred – Ana Machi Sahel",
+"artist": "Saad Lamjarred",
+"titles": [
+"Ana Machi Sahel"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Saad Lamjarred – Mal Hbibi Malou",
+"artist": "Saad Lamjarred",
+"titles": [
+"Mal Hbibi Malou"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Saad Lamjarred – Let Go",
+"artist": "Saad Lamjarred",
+"titles": [
+"Let Go"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Saad Lamjarred – Salina Salina",
+"artist": "Saad Lamjarred",
+"titles": [
+"Salina Salina"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Saad Lamjarred & Shreya Ghoshal – Guli Mata",
+"artist": "Saad Lamjarred & Shreya Ghoshal",
+"titles": [
+"Guli Mata"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Hatim Ammor – Hasdouna",
+"artist": "Hatim Ammor",
+"titles": [
+"Hasdouna"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Zouhair Bahaoui – Dinero",
+"artist": "Zouhair Bahaoui",
+"titles": [
+"Dinero"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Aymane Serhani – Nti Sbabi",
+"artist": "Aymane Serhani",
+"titles": [
+"Nti Sbabi"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Douzi – Mazal Mazal",
+"artist": "Douzi",
+"titles": [
+"Mazal Mazal"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Asma Lmnawar – Andou Zine",
+"artist": "Asma Lmnawar",
+"titles": [
+"Andou Zine"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Samira Said – Mazal",
+"artist": "Samira Said",
+"titles": [
+"Mazal"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Samira Said & Cheb Mami – Youm Wara Youm",
+"artist": "Samira Said & Cheb Mami",
+"titles": [
+"Youm Wara Youm"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Ahmed Chawki ft. Pitbull – Habibi I Love You",
+"artist": "Ahmed Chawki ft. Pitbull",
+"titles": [
+"Habibi I Love You"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Ahmed Chawki – Time of Our Lives",
+"artist": "Ahmed Chawki",
+"titles": [
+"Time of Our Lives"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "RedOne ft. Daddy Yankee, French Montana & Dinah Jane – Boom Boom",
+"artist": "RedOne ft. Daddy Yankee, French Montana & Dinah Jane",
+"titles": [
+"Boom Boom"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Manal – Taj",
+"artist": "Manal",
+"titles": [
+"Taj"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Manal – Niya",
+"artist": "Manal",
+"titles": [
+"Niya"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Gims & Dystinct – Spider",
+"artist": "Gims & Dystinct",
+"titles": [
+"Spider"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "CKay ft. ElGrandeToto – Love Nwantiti (North African Remix)",
+"artist": "CKay ft. ElGrandeToto",
+"titles": [
+"Love Nwantiti"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "ElGrandeToto – Mghayer",
+"artist": "ElGrandeToto",
+"titles": [
+"Mghayer"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Dizzy DROS – M3a L3echrane",
+"artist": "Dizzy DROS",
+"titles": [
+"M3a L3echrane"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Fnaïre – Yed El Henna",
+"artist": "Fnaïre",
+"titles": [
+"Yed El Henna"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "H-Kayne – Issawa Style",
+"artist": "H-Kayne",
+"titles": [
+"Issawa Style"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Lartiste ft. Awa Imani – Chocolat",
+"artist": "Lartiste ft. Awa Imani",
+"titles": [
+"Chocolat"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Lartiste – Clandestina",
+"artist": "Lartiste",
+"titles": [
+"Clandestina"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "DJ Hamida ft. Lartiste – C'est une frappe",
+"artist": "DJ Hamida ft. Lartiste",
+"titles": [
+"C'est une frappe"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Hamid Zahir – Lalla Fatima",
+"artist": "Hamid Zahir",
+"titles": [
+"Lalla Fatima"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Najat Aatabou – Hadi Kedba Bayna",
+"artist": "Najat Aatabou",
+"titles": [
+"Hadi Kedba Bayna"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Zina Daoudia – Rendez-Vous",
+"artist": "Zina Daoudia",
+"titles": [
+"Rendez-Vous"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Zina Daoudia – Aatini Saki",
+"artist": "Zina Daoudia",
+"titles": [
+"Aatini Saki"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Jil Jilala – Laayoune Ainiya",
+"artist": "Jil Jilala",
+"titles": [
+"Laayoune Ainiya"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Nass El Ghiwane – Essiniya",
+"artist": "Nass El Ghiwane",
+"titles": [
+"Essiniya"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
 "name": "Otilia – Bilionera",
 "artist": "Otilia",
 "titles": [
@@ -6257,15 +6545,6 @@ window.CATALOG = [
 "artist": "Shaggy, Mohombi, Faydee & Costi",
 "titles": [
 "Habibi I Need Your Love"
-],
-"yt": "",
-"category": "Arabic & Maghreb"
-},
-{
-"name": "Ahmed Chawki ft. Pitbull – Habibi I Love You",
-"artist": "Ahmed Chawki ft. Pitbull",
-"titles": [
-"Habibi I Love You"
 ],
 "yt": "",
 "category": "Arabic & Maghreb"

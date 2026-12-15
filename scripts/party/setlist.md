@@ -689,3 +689,37 @@
 - [ ] Tainy, Bad Bunny & Julieta Venegas – Lo Siento BB:/
 - [ ] El Alfa ft. Busta Rhymes, Anitta, Wisin & CJ – La Mamá de la Mamá
 - [ ] Manuel Turizo – La Bachata
+
+## Morocco
+- [ ] Saad Lamjarred – Ana Machi Sahel
+- [ ] Saad Lamjarred – Mal Hbibi Malou
+- [ ] Saad Lamjarred – Let Go
+- [ ] Saad Lamjarred – Salina Salina
+- [ ] Saad Lamjarred & Shreya Ghoshal – Guli Mata
+- [ ] Hatim Ammor – Hasdouna
+- [ ] Zouhair Bahaoui – Dinero
+- [ ] Aymane Serhani – Nti Sbabi
+- [ ] Douzi – Mazal Mazal
+- [ ] Asma Lmnawar – Andou Zine
+- [ ] Samira Said – Mazal
+- [ ] Samira Said & Cheb Mami – Youm Wara Youm
+- [ ] Ahmed Chawki ft. Pitbull – Habibi I Love You
+- [ ] Ahmed Chawki – Time of Our Lives
+- [ ] RedOne ft. Daddy Yankee, French Montana & Dinah Jane – Boom Boom
+- [ ] Manal – Taj
+- [ ] Manal – Niya
+- [ ] Gims & Dystinct – Spider
+- [ ] CKay ft. ElGrandeToto – Love Nwantiti (North African Remix)
+- [ ] ElGrandeToto – Mghayer
+- [ ] Dizzy DROS – M3a L3echrane
+- [ ] Fnaïre – Yed El Henna
+- [ ] H-Kayne – Issawa Style
+- [ ] Lartiste ft. Awa Imani – Chocolat
+- [ ] Lartiste – Clandestina
+- [ ] DJ Hamida ft. Lartiste – C'est une frappe
+- [ ] Hamid Zahir – Lalla Fatima
+- [ ] Najat Aatabou – Hadi Kedba Bayna
+- [ ] Zina Daoudia – Rendez-Vous
+- [ ] Zina Daoudia – Aatini Saki
+- [ ] Jil Jilala – Laayoune Ainiya
+- [ ] Nass El Ghiwane – Essiniya
