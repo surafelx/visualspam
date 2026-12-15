@@ -649,6 +649,1014 @@ window.CATALOG = [
 "category": "Everyone"
 },
 {
+"name": "Flo Rida ft. T-Pain – Low",
+"artist": "Flo Rida ft. T-Pain",
+"titles": [
+"Low"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Flo Rida – Good Feeling",
+"artist": "Flo Rida",
+"titles": [
+"Good Feeling"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Pitbull ft. John Ryan – Fireball",
+"artist": "Pitbull ft. John Ryan",
+"titles": [
+"Fireball"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Pitbull – I Know You Want Me (Calle Ocho)",
+"artist": "Pitbull",
+"titles": [
+"I Know You Want Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Pitbull – Hotel Room Service",
+"artist": "Pitbull",
+"titles": [
+"Hotel Room Service"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "David Guetta ft. Akon – Sexy Chick",
+"artist": "David Guetta ft. Akon",
+"titles": [
+"Sexy Chick"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Akon ft. Eminem – Smack That",
+"artist": "Akon ft. Eminem",
+"titles": [
+"Smack That"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Akon – Right Now Na Na Na",
+"artist": "Akon",
+"titles": [
+"Right Now Na Na Na"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Taio Cruz – Dynamite",
+"artist": "Taio Cruz",
+"titles": [
+"Dynamite"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Taio Cruz ft. Ludacris – Break Your Heart",
+"artist": "Taio Cruz ft. Ludacris",
+"titles": [
+"Break Your Heart"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Usher ft. Pitbull – DJ Got Us Fallin' in Love",
+"artist": "Usher ft. Pitbull",
+"titles": [
+"DJ Got Us Fallin' in Love"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Usher ft. will.i.am – OMG",
+"artist": "Usher ft. will.i.am",
+"titles": [
+"OMG"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "The Black Eyed Peas – Pump It",
+"artist": "The Black Eyed Peas",
+"titles": [
+"Pump It"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "The Black Eyed Peas – Boom Boom Pow",
+"artist": "The Black Eyed Peas",
+"titles": [
+"Boom Boom Pow"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Kesha – TiK ToK",
+"artist": "Kesha",
+"titles": [
+"TiK ToK"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Lady Gaga – Poker Face",
+"artist": "Lady Gaga",
+"titles": [
+"Poker Face"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Lady Gaga – Just Dance",
+"artist": "Lady Gaga",
+"titles": [
+"Just Dance"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Lady Gaga – Bad Romance",
+"artist": "Lady Gaga",
+"titles": [
+"Bad Romance"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rihanna – Only Girl",
+"artist": "Rihanna",
+"titles": [
+"Only Girl"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rihanna – Pon de Replay",
+"artist": "Rihanna",
+"titles": [
+"Pon de Replay"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Beyoncé – Single Ladies",
+"artist": "Beyoncé",
+"titles": [
+"Single Ladies"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bruno Mars – 24K Magic",
+"artist": "Bruno Mars",
+"titles": [
+"24K Magic"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Justin Timberlake – SexyBack",
+"artist": "Justin Timberlake",
+"titles": [
+"SexyBack"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Justin Timberlake – Can't Stop the Feeling",
+"artist": "Justin Timberlake",
+"titles": [
+"Can't Stop the Feeling"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nelly Furtado ft. Timbaland – Promiscuous",
+"artist": "Nelly Furtado ft. Timbaland",
+"titles": [
+"Promiscuous"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Timbaland – The Way I Are",
+"artist": "Timbaland",
+"titles": [
+"The Way I Are"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Chris Brown – Forever",
+"artist": "Chris Brown",
+"titles": [
+"Forever"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Chris Brown – Yeah 3x",
+"artist": "Chris Brown",
+"titles": [
+"Yeah 3x"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Jay Sean ft. Lil Wayne – Down",
+"artist": "Jay Sean ft. Lil Wayne",
+"titles": [
+"Down"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ne-Yo – Closer",
+"artist": "Ne-Yo",
+"titles": [
+"Closer"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Maroon 5 ft. Christina Aguilera – Moves Like Jagger",
+"artist": "Maroon 5 ft. Christina Aguilera",
+"titles": [
+"Moves Like Jagger"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Carly Rae Jepsen – Call Me Maybe",
+"artist": "Carly Rae Jepsen",
+"titles": [
+"Call Me Maybe"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nicki Minaj – Starships",
+"artist": "Nicki Minaj",
+"titles": [
+"Starships"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Macklemore & Ryan Lewis – Can't Hold Us",
+"artist": "Macklemore & Ryan Lewis",
+"titles": [
+"Can't Hold Us"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "DJ Snake & Lil Jon – Turn Down for What",
+"artist": "DJ Snake & Lil Jon",
+"titles": [
+"Turn Down for What"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Lil Jon & The East Side Boyz – Get Low",
+"artist": "Lil Jon & The East Side Boyz",
+"titles": [
+"Get Low"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Mohombi – Bumpy Ride",
+"artist": "Mohombi",
+"titles": [
+"Bumpy Ride"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Inna – Hot",
+"artist": "Inna",
+"titles": [
+"Hot"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Yolanda Be Cool & DCUP – We No Speak Americano",
+"artist": "Yolanda Be Cool & DCUP",
+"titles": [
+"We No Speak Americano"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daft Punk – Get Lucky",
+"artist": "Daft Punk",
+"titles": [
+"Get Lucky"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daft Punk – One More Time",
+"artist": "Daft Punk",
+"titles": [
+"One More Time"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Calvin Harris – Summer",
+"artist": "Calvin Harris",
+"titles": [
+"Summer"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Calvin Harris – Feel So Close",
+"artist": "Calvin Harris",
+"titles": [
+"Feel So Close"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Calvin Harris & Rihanna – This Is What You Came For",
+"artist": "Calvin Harris & Rihanna",
+"titles": [
+"This Is What You Came For"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Calvin Harris & Dua Lipa – One Kiss",
+"artist": "Calvin Harris & Dua Lipa",
+"titles": [
+"One Kiss"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Swedish House Mafia – Don't You Worry Child",
+"artist": "Swedish House Mafia",
+"titles": [
+"Don't You Worry Child"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Dua Lipa – Don't Start Now",
+"artist": "Dua Lipa",
+"titles": [
+"Don't Start Now"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bob Sinclar – Love Generation",
+"artist": "Bob Sinclar",
+"titles": [
+"Love Generation"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bob Sinclar – World, Hold On",
+"artist": "Bob Sinclar",
+"titles": [
+"World, Hold On"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Eric Prydz – Call on Me",
+"artist": "Eric Prydz",
+"titles": [
+"Call on Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Darude – Sandstorm",
+"artist": "Darude",
+"titles": [
+"Sandstorm"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Major Lazer ft. Busy Signal – Watch Out for This (Bumaye)",
+"artist": "Major Lazer ft. Busy Signal",
+"titles": [
+"Watch Out for This"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ricky Martin – Livin' la Vida Loca",
+"artist": "Ricky Martin",
+"titles": [
+"Livin' la Vida Loca"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Marc Anthony – Vivir Mi Vida",
+"artist": "Marc Anthony",
+"titles": [
+"Vivir Mi Vida"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daddy Yankee & Snow – Con Calma",
+"artist": "Daddy Yankee & Snow",
+"titles": [
+"Con Calma"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daddy Yankee – Limbo",
+"artist": "Daddy Yankee",
+"titles": [
+"Limbo"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shakira – Whenever Wherever",
+"artist": "Shakira",
+"titles": [
+"Whenever Wherever"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shakira – She Wolf",
+"artist": "Shakira",
+"titles": [
+"She Wolf"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shakira ft. Dizzee Rascal – Loca",
+"artist": "Shakira ft. Dizzee Rascal",
+"titles": [
+"Loca"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Enrique Iglesias – Súbeme la Radio",
+"artist": "Enrique Iglesias",
+"titles": [
+"Súbeme la Radio"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Luis Fonsi & Demi Lovato – Échame la Culpa",
+"artist": "Luis Fonsi & Demi Lovato",
+"titles": [
+"Échame la Culpa"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Cardi B, Bad Bunny & J Balvin – I Like It",
+"artist": "Cardi B, Bad Bunny & J Balvin",
+"titles": [
+"I Like It"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny – Tití Me Preguntó",
+"artist": "Bad Bunny",
+"titles": [
+"Tití Me Preguntó"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Farruko – Pepas",
+"artist": "Farruko",
+"titles": [
+"Pepas"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Camila Cabello – Havana",
+"artist": "Camila Cabello",
+"titles": [
+"Havana"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Lou Bega – Mambo No. 5",
+"artist": "Lou Bega",
+"titles": [
+"Mambo No. 5"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Celia Cruz – La Vida Es un Carnaval",
+"artist": "Celia Cruz",
+"titles": [
+"La Vida Es un Carnaval"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Gipsy Kings – Bamboléo",
+"artist": "Gipsy Kings",
+"titles": [
+"Bamboléo"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sean Paul – We Be Burnin'",
+"artist": "Sean Paul",
+"titles": [
+"We Be Burnin'"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sean Paul ft. Keyshia Cole – Give It Up to Me",
+"artist": "Sean Paul ft. Keyshia Cole",
+"titles": [
+"Give It Up to Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Kevin Lyttle – Turn Me On",
+"artist": "Kevin Lyttle",
+"titles": [
+"Turn Me On"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rupee – Tempted to Touch",
+"artist": "Rupee",
+"titles": [
+"Tempted to Touch"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Chaka Demus & Pliers – Murder She Wrote",
+"artist": "Chaka Demus & Pliers",
+"titles": [
+"Murder She Wrote"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Drake – One Dance",
+"artist": "Drake",
+"titles": [
+"One Dance"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "OutKast – Hey Ya",
+"artist": "OutKast",
+"titles": [
+"Hey Ya"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "House of Pain – Jump Around",
+"artist": "House of Pain",
+"titles": [
+"Jump Around"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Kris Kross – Jump",
+"artist": "Kris Kross",
+"titles": [
+"Jump"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "MC Hammer – U Can't Touch This",
+"artist": "MC Hammer",
+"titles": [
+"U Can't Touch This"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Montell Jordan – This Is How We Do It",
+"artist": "Montell Jordan",
+"titles": [
+"This Is How We Do It"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Snoop Dogg ft. Pharrell – Drop It Like It's Hot",
+"artist": "Snoop Dogg ft. Pharrell",
+"titles": [
+"Drop It Like It's Hot"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "DJ Casper – Cha Cha Slide",
+"artist": "DJ Casper",
+"titles": [
+"Cha Cha Slide"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Cupid – Cupid Shuffle",
+"artist": "Cupid",
+"titles": [
+"Cupid Shuffle"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "ABBA – Dancing Queen",
+"artist": "ABBA",
+"titles": [
+"Dancing Queen"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "ABBA – Gimme Gimme Gimme",
+"artist": "ABBA",
+"titles": [
+"Gimme Gimme Gimme"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Earth, Wind & Fire – September",
+"artist": "Earth, Wind & Fire",
+"titles": [
+"September"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Kool & The Gang – Celebration",
+"artist": "Kool & The Gang",
+"titles": [
+"Celebration"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "KC and the Sunshine Band – That's the Way (I Like It)",
+"artist": "KC and the Sunshine Band",
+"titles": [
+"That's the Way"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Donna Summer – Hot Stuff",
+"artist": "Donna Summer",
+"titles": [
+"Hot Stuff"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sister Sledge – We Are Family",
+"artist": "Sister Sledge",
+"titles": [
+"We Are Family"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Michael Jackson – Beat It",
+"artist": "Michael Jackson",
+"titles": [
+"Beat It"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Michael Jackson – Thriller",
+"artist": "Michael Jackson",
+"titles": [
+"Thriller"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Michael Jackson – Smooth Criminal",
+"artist": "Michael Jackson",
+"titles": [
+"Smooth Criminal"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Whitney Houston – I Wanna Dance with Somebody",
+"artist": "Whitney Houston",
+"titles": [
+"I Wanna Dance with Somebody"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wham! – Wake Me Up Before You Go-Go",
+"artist": "Wham!",
+"titles": [
+"Wake Me Up Before You Go-Go"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "a-ha – Take On Me",
+"artist": "a-ha",
+"titles": [
+"Take On Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Cyndi Lauper – Girls Just Want to Have Fun",
+"artist": "Cyndi Lauper",
+"titles": [
+"Girls Just Want to Have Fun"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Madonna – Hung Up",
+"artist": "Madonna",
+"titles": [
+"Hung Up"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Kylie Minogue – Can't Get You Out of My Head",
+"artist": "Kylie Minogue",
+"titles": [
+"Can't Get You Out of My Head"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Cher – Believe",
+"artist": "Cher",
+"titles": [
+"Believe"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Britney Spears – Toxic",
+"artist": "Britney Spears",
+"titles": [
+"Toxic"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Britney Spears – ...Baby One More Time",
+"artist": "Britney Spears",
+"titles": [
+"...Baby One More Time"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Backstreet Boys – Everybody (Backstreet's Back)",
+"artist": "Backstreet Boys",
+"titles": [
+"Everybody"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Spice Girls – Wannabe",
+"artist": "Spice Girls",
+"titles": [
+"Wannabe"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Aqua – Barbie Girl",
+"artist": "Aqua",
+"titles": [
+"Barbie Girl"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Haddaway – What Is Love",
+"artist": "Haddaway",
+"titles": [
+"What Is Love"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Corona – The Rhythm of the Night",
+"artist": "Corona",
+"titles": [
+"The Rhythm of the Night"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Eiffel 65 – Blue",
+"artist": "Eiffel 65",
+"titles": [
+"Blue"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Snap! – Rhythm Is a Dancer",
+"artist": "Snap!",
+"titles": [
+"Rhythm Is a Dancer"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "2 Unlimited – No Limit",
+"artist": "2 Unlimited",
+"titles": [
+"No Limit"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Technotronic – Pump Up the Jam",
+"artist": "Technotronic",
+"titles": [
+"Pump Up the Jam"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Vengaboys – Boom, Boom, Boom, Boom!!",
+"artist": "Vengaboys",
+"titles": [
+"Boom, Boom, Boom, Boom!!"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Vengaboys – We Like to Party",
+"artist": "Vengaboys",
+"titles": [
+"We Like to Party"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
 "name": "Rema – Calm Down",
 "artist": "Rema",
 "titles": [
@@ -2794,15 +3802,6 @@ window.CATALOG = [
 "category": "Balkan & Turkish"
 },
 {
-"name": "Inna – Hot",
-"artist": "Inna",
-"titles": [
-"Hot"
-],
-"yt": "",
-"category": "Balkan & Turkish"
-},
-{
 "name": "Inna – Yalla",
 "artist": "Inna",
 "titles": [
@@ -3037,222 +4036,6 @@ window.CATALOG = [
 "category": "Arabic & Maghreb"
 },
 {
-"name": "Mohombi – Bumpy Ride",
-"artist": "Mohombi",
-"titles": [
-"Bumpy Ride"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Flo Rida ft. T-Pain – Low",
-"artist": "Flo Rida ft. T-Pain",
-"titles": [
-"Low"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Flo Rida – Good Feeling",
-"artist": "Flo Rida",
-"titles": [
-"Good Feeling"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Pitbull ft. John Ryan – Fireball",
-"artist": "Pitbull ft. John Ryan",
-"titles": [
-"Fireball"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "David Guetta ft. Akon – Sexy Chick",
-"artist": "David Guetta ft. Akon",
-"titles": [
-"Sexy Chick"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Akon ft. Eminem – Smack That",
-"artist": "Akon ft. Eminem",
-"titles": [
-"Smack That"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Akon – Right Now Na Na Na",
-"artist": "Akon",
-"titles": [
-"Right Now Na Na Na"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Taio Cruz – Dynamite",
-"artist": "Taio Cruz",
-"titles": [
-"Dynamite"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Usher ft. Pitbull – DJ Got Us Fallin' in Love",
-"artist": "Usher ft. Pitbull",
-"titles": [
-"DJ Got Us Fallin' in Love"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Nelly Furtado ft. Timbaland – Promiscuous",
-"artist": "Nelly Furtado ft. Timbaland",
-"titles": [
-"Promiscuous"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Timbaland – The Way I Are",
-"artist": "Timbaland",
-"titles": [
-"The Way I Are"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "The Black Eyed Peas – Pump It",
-"artist": "The Black Eyed Peas",
-"titles": [
-"Pump It"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Justin Timberlake – SexyBack",
-"artist": "Justin Timberlake",
-"titles": [
-"SexyBack"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Justin Timberlake – Can't Stop the Feeling",
-"artist": "Justin Timberlake",
-"titles": [
-"Can't Stop the Feeling"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Kesha – TiK ToK",
-"artist": "Kesha",
-"titles": [
-"TiK ToK"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Macklemore & Ryan Lewis – Can't Hold Us",
-"artist": "Macklemore & Ryan Lewis",
-"titles": [
-"Can't Hold Us"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "DJ Snake & Lil Jon – Turn Down for What",
-"artist": "DJ Snake & Lil Jon",
-"titles": [
-"Turn Down for What"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Shakira – Whenever Wherever",
-"artist": "Shakira",
-"titles": [
-"Whenever Wherever"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Rihanna – Only Girl",
-"artist": "Rihanna",
-"titles": [
-"Only Girl"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Rihanna – Pon de Replay",
-"artist": "Rihanna",
-"titles": [
-"Pon de Replay"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Beyoncé – Single Ladies",
-"artist": "Beyoncé",
-"titles": [
-"Single Ladies"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Lady Gaga – Poker Face",
-"artist": "Lady Gaga",
-"titles": [
-"Poker Face"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Lady Gaga – Just Dance",
-"artist": "Lady Gaga",
-"titles": [
-"Just Dance"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Bruno Mars – 24K Magic",
-"artist": "Bruno Mars",
-"titles": [
-"24K Magic"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
 "name": "Pharrell Williams – Happy",
 "artist": "Pharrell Williams",
 "titles": [
@@ -3271,172 +4054,10 @@ window.CATALOG = [
 "category": "Everyone"
 },
 {
-"name": "Camila Cabello – Havana",
-"artist": "Camila Cabello",
-"titles": [
-"Havana"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Daft Punk – Get Lucky",
-"artist": "Daft Punk",
-"titles": [
-"Get Lucky"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Daft Punk – One More Time",
-"artist": "Daft Punk",
-"titles": [
-"One More Time"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Calvin Harris – Summer",
-"artist": "Calvin Harris",
-"titles": [
-"Summer"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Calvin Harris & Rihanna – This Is What You Came For",
-"artist": "Calvin Harris & Rihanna",
-"titles": [
-"This Is What You Came For"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Swedish House Mafia – Don't You Worry Child",
-"artist": "Swedish House Mafia",
-"titles": [
-"Don't You Worry Child"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Ricky Martin – Livin' la Vida Loca",
-"artist": "Ricky Martin",
-"titles": [
-"Livin' la Vida Loca"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Marc Anthony – Vivir Mi Vida",
-"artist": "Marc Anthony",
-"titles": [
-"Vivir Mi Vida"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Daddy Yankee & Snow – Con Calma",
-"artist": "Daddy Yankee & Snow",
-"titles": [
-"Con Calma"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "ABBA – Gimme Gimme Gimme",
-"artist": "ABBA",
-"titles": [
-"Gimme Gimme Gimme"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "ABBA – Dancing Queen",
-"artist": "ABBA",
-"titles": [
-"Dancing Queen"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Earth, Wind & Fire – September",
-"artist": "Earth, Wind & Fire",
-"titles": [
-"September"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Whitney Houston – I Wanna Dance with Somebody",
-"artist": "Whitney Houston",
-"titles": [
-"I Wanna Dance with Somebody"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "OutKast – Hey Ya",
-"artist": "OutKast",
-"titles": [
-"Hey Ya"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Haddaway – What Is Love",
-"artist": "Haddaway",
-"titles": [
-"What Is Love"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Corona – The Rhythm of the Night",
-"artist": "Corona",
-"titles": [
-"The Rhythm of the Night"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Eiffel 65 – Blue",
-"artist": "Eiffel 65",
-"titles": [
-"Blue"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
 "name": "Bomfunk MC's – Freestyler",
 "artist": "Bomfunk MC's",
 "titles": [
 "Freestyler"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "House of Pain – Jump Around",
-"artist": "House of Pain",
-"titles": [
-"Jump Around"
 ],
 "yt": "",
 "category": "Everyone"
@@ -3473,15 +4094,6 @@ window.CATALOG = [
 "artist": "The Weeknd",
 "titles": [
 "I Feel It Coming"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Drake – One Dance",
-"artist": "Drake",
-"titles": [
-"One Dance"
 ],
 "yt": "",
 "category": "Everyone"
@@ -3622,15 +4234,6 @@ window.CATALOG = [
 "category": "Everyone"
 },
 {
-"name": "Cardi B, Bad Bunny & J Balvin – I Like It",
-"artist": "Cardi B, Bad Bunny & J Balvin",
-"titles": [
-"I Like It"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
 "name": "Doja Cat – Say So",
 "artist": "Doja Cat",
 "titles": [
@@ -3689,24 +4292,6 @@ window.CATALOG = [
 "artist": "Beyoncé",
 "titles": [
 "CUFF IT"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Nicki Minaj – Starships",
-"artist": "Nicki Minaj",
-"titles": [
-"Starships"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Bad Bunny – Tití Me Preguntó",
-"artist": "Bad Bunny",
-"titles": [
-"Tití Me Preguntó"
 ],
 "yt": "",
 "category": "Everyone"
