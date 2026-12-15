@@ -434,3 +434,116 @@
 - [ ] Little Big – Skibidi
 - [ ] Serebro – Мама Люба
 - [ ] Дискотека Авария – Малинки
+
+## For the 18 to 23 crowd
+- [ ] Sabrina Carpenter – Espresso
+- [ ] Chappell Roan – HOT TO GO!
+- [ ] Chappell Roan – Pink Pony Club
+- [ ] Charli XCX – 360
+- [ ] Charli XCX – Apple
+- [ ] Billie Eilish – bad guy
+- [ ] Dua Lipa – Houdini
+- [ ] Dua Lipa – Dance the Night
+- [ ] Dua Lipa – Physical
+- [ ] Doja Cat – Say So
+- [ ] Doja Cat – Paint The Town Red
+- [ ] Doja Cat ft. SZA – Kiss Me More
+- [ ] Tate McRae – greedy
+- [ ] Olivia Rodrigo – good 4 u
+- [ ] Harry Styles – As It Was
+- [ ] Harry Styles – Watermelon Sugar
+- [ ] The Weeknd – Starboy
+- [ ] The Weeknd – Can't Feel My Face
+- [ ] The Weeknd – Save Your Tears
+- [ ] Miley Cyrus – Flowers
+- [ ] Miley Cyrus – Party in the U.S.A.
+- [ ] Lizzo – About Damn Time
+- [ ] Taylor Swift – Shake It Off
+- [ ] Taylor Swift – Cruel Summer
+- [ ] Ariana Grande – Into You
+- [ ] Justin Bieber – Sorry
+- [ ] Justin Bieber – What Do You Mean?
+- [ ] Lady Gaga – Abracadabra
+- [ ] Troye Sivan – Rush
+- [ ] Shaboozey – A Bar Song (Tipsy)
+- [ ] PinkPantheress & Ice Spice – Boy's a liar Pt. 2
+- [ ] Beyoncé – CUFF IT
+- [ ] Rihanna ft. Drake – Work
+- [ ] Icona Pop ft. Charli XCX – I Love It
+- [ ] LMFAO – Sexy and I Know It
+- [ ] Nicki Minaj – Super Bass
+- [ ] Katy Perry – Last Friday Night (T.G.I.F.)
+- [ ] One Direction – What Makes You Beautiful
+- [ ] The Killers – Mr. Brightside
+- [ ] Sophie Ellis-Bextor – Murder on the Dancefloor
+- [ ] Natasha Bedingfield – Unwritten
+- [ ] Nelly Furtado – Maneater
+- [ ] Drake – God's Plan
+- [ ] Drake – Nice For What
+- [ ] Drake – In My Feelings
+- [ ] Travis Scott – SICKO MODE
+- [ ] Travis Scott – goosebumps
+- [ ] Travis Scott – FE!N
+- [ ] Kendrick Lamar – HUMBLE
+- [ ] Kendrick Lamar – Not Like Us
+- [ ] Post Malone – rockstar
+- [ ] Post Malone & Swae Lee – Sunflower
+- [ ] Future – Mask Off
+- [ ] Kanye West – Stronger
+- [ ] Lil Nas X & Jack Harlow – INDUSTRY BABY
+- [ ] Lil Nas X – Old Town Road
+- [ ] Jack Harlow – Lovin on Me
+- [ ] Jack Harlow – First Class
+- [ ] Cardi B – Bodak Yellow
+- [ ] Megan Thee Stallion – Savage
+- [ ] Migos ft. Lil Uzi Vert – Bad and Boujee
+- [ ] Rae Sremmurd ft. Gucci Mane – Black Beatles
+- [ ] Sheck Wes – Mo Bamba
+- [ ] Fetty Wap – Trap Queen
+- [ ] Pop Smoke – Dior
+- [ ] Central Cee & Dave – Sprinter
+- [ ] Chris Brown – Under The Influence
+- [ ] Chris Brown & Young Thug – Go Crazy
+- [ ] DJ Khaled ft. Rihanna & Bryson Tiller – Wild Thoughts
+- [ ] Soulja Boy – Crank That (Soulja Boy)
+- [ ] T-Pain – Buy U a Drank
+- [ ] David Guetta & Bebe Rexha – I'm Good (Blue)
+- [ ] Calvin Harris & Ellie Goulding – Miracle
+- [ ] Cassö, RAYE & D-Block Europe – Prada
+- [ ] Peggy Gou – (It Goes Like) Nanana
+- [ ] Joel Corry ft. MNEK – Head & Heart
+- [ ] Regard – Ride It
+- [ ] Meduza ft. Goodboys – Piece of Your Heart
+- [ ] Tiësto – The Business
+- [ ] Kungs vs Cookin' on 3 Burners – This Girl
+- [ ] Jax Jones ft. RAYE – You Don't Know Me
+- [ ] Disclosure ft. Sam Smith – Latch
+- [ ] The Chainsmokers ft. Halsey – Closer
+- [ ] The Chainsmokers ft. Daya – Don't Let Me Down
+- [ ] Zedd, Maren Morris & Grey – The Middle
+- [ ] DJ Snake ft. Justin Bieber – Let Me Love You
+- [ ] Major Lazer ft. Justin Bieber & MØ – Cold Water
+- [ ] Avicii – The Nights
+- [ ] Fred again.. – Delilah (pull me out of this)
+- [ ] Bad Bunny – DtMF
+- [ ] Bad Bunny & Chencho Corleone – Me Porto Bonito
+- [ ] Bad Bunny & Jhay Cortez – Dákiti
+- [ ] Karol G & Nicki Minaj – Tusa
+- [ ] Karol G – Provenza
+- [ ] Karol G – Si Antes Te Hubiera Conocido
+- [ ] Bizarrap & Quevedo – Quédate (BZRP Music Sessions Vol. 52)
+- [ ] Bizarrap & Shakira – BZRP Music Sessions Vol. 53
+- [ ] Rosalía – Despechá
+- [ ] Rauw Alejandro – Todo de Ti
+- [ ] Daddy Yankee – Dura
+- [ ] Anitta – Envolver
+- [ ] Moliy, Silent Addy, Skillibeng & Shenseea – Shake It to the Max (FLY) (Remix)
+- [ ] Tyla – Push 2 Start
+- [ ] Tems – Love Me JeJe
+- [ ] Asake – Lonely at the Top
+- [ ] Asake & Olamide – Amapiano
+- [ ] Shallipopi – Cast
+- [ ] Davido ft. Omah Lay – With You
+- [ ] Victony & Tempoe – Soweto
+- [ ] Lojay & Sarz – Monalisa
+- [ ] Omah Lay – Soso

@@ -14,6 +14,7 @@ SECTION_TO_CATEGORY = {
     "Morocco, the Maghreb and Arabic pop": "Arabic & Maghreb",
     "Afghanistan, Persian pop and Bollywood": "Afghan & Persian",
     "China and East Asia": "East Asia",
+    "For the 18 to 23 crowd": "Everyone",
     "Uzbekistan": "Central Asia",
     "Central Asia and Russian-language hits": "Central Asia",
 }
