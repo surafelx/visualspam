@@ -16,6 +16,7 @@ SECTION_TO_CATEGORY = {
     "China and East Asia": "East Asia",
     "For the 18 to 23 crowd": "Everyone",
     "Dancehall": "Everyone",
+    "Reggaeton": "Everyone",
     "Uzbekistan": "Central Asia",
     "Central Asia and Russian-language hits": "Central Asia",
 }

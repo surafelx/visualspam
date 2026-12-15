@@ -407,3 +407,96 @@ The songs from setlist.md that most of the room will dance to without thinking. 
 - [ ] Tory Lanez – Luv
 - [ ] French Montana ft. Swae Lee – Unforgettable
 - [ ] OMI – Cheerleader (Felix Jaehn Remix)
+
+## Reggaeton
+
+**Old-school perreo**
+- [ ] Daddy Yankee – Rompe
+- [ ] Daddy Yankee – Lo Que Pasó, Pasó
+- [ ] Daddy Yankee – Ella Me Levantó
+- [ ] Daddy Yankee – Llamado de Emergencia
+- [ ] Don Omar – Dile
+- [ ] Don Omar – Pobre Diabla
+- [ ] Wisin & Yandel – Rakata
+- [ ] Wisin & Yandel – Pam Pam
+- [ ] Wisin & Yandel – Abusadora
+- [ ] Wisin & Yandel – Algo Me Gusta de Ti
+- [ ] Wisin & Yandel ft. Jennifer Lopez – Follow the Leader
+- [ ] Tego Calderón – Pa' Que Retozen
+- [ ] N.O.R.E. ft. Nina Sky & Daddy Yankee – Oye Mi Canto
+- [ ] Zion & Lennox ft. Daddy Yankee – Yo Voy
+- [ ] Ivy Queen – Quiero Bailar
+- [ ] Calle 13 – Atrévete-te-te
+- [ ] Angel & Khriz – Ven Báilalo
+- [ ] Plan B – Fanática Sensual
+- [ ] Plan B – Candy
+- [ ] RKM & Ken-Y – Down
+
+**2014 to 2019 hits**
+- [ ] J Balvin – Ginza
+- [ ] J Balvin ft. Farruko – 6 AM
+- [ ] J Balvin – Ay Vamos
+- [ ] J Balvin ft. Pharrell, BIA & Sky – Safari
+- [ ] J Balvin – Reggaetón
+- [ ] Nicky Jam – Travesuras
+- [ ] Nicky Jam – Hasta el Amanecer
+- [ ] Nicky Jam & J Balvin – X (Equis)
+- [ ] Maluma – Felices los 4
+- [ ] Maluma – Borró Cassette
+- [ ] Maluma – Corazón
+- [ ] Shakira & Maluma – Clandestino
+- [ ] Daddy Yankee – Shaky Shaky
+- [ ] Daddy Yankee & Ozuna – La Rompe Corazones
+- [ ] Ozuna – Se Preparó
+- [ ] Ozuna – Baila Baila Baila
+- [ ] Natti Natasha & Ozuna – Criminal
+- [ ] Nio García, Casper Mágico, Bad Bunny, Darell, Ozuna & Nicky Jam – Te Boté (Remix)
+- [ ] Becky G & Bad Bunny – Mayores
+- [ ] Becky G & Natti Natasha – Sin Pijama
+- [ ] Karol G – Mi Cama
+- [ ] Bad Bunny ft. Drake – MIA
+- [ ] Bad Bunny – Callaíta
+- [ ] Anuel AA, Daddy Yankee, Karol G, Ozuna & J Balvin – China
+- [ ] Anuel AA & Karol G – Secreto
+- [ ] Sech ft. Darell – Otro Trago
+- [ ] Lunay, Daddy Yankee & Bad Bunny – Soltera (Remix)
+- [ ] Jhay Cortez, J Balvin & Bad Bunny – No Me Conoce (Remix)
+- [ ] CNCO – Reggaetón Lento (Bailemos)
+- [ ] Danny Ocean – Me Rehúso
+- [ ] Wisin ft. Ozuna – Escápate Conmigo
+- [ ] Enrique Iglesias ft. Bad Bunny – El Baño
+- [ ] Joey Montana – Picky
+- [ ] Chino & Nacho ft. Daddy Yankee – Andas en Mi Cabeza
+
+**2020 to now**
+- [ ] Bad Bunny – Yo Perreo Sola
+- [ ] Bad Bunny, Jowell & Randy & Ñengo Flow – Safaera
+- [ ] Bad Bunny – Efecto
+- [ ] Bad Bunny – Moscow Mule
+- [ ] Bad Bunny & Rauw Alejandro – Party
+- [ ] Bad Bunny & Bomba Estéreo – Ojitos Lindos
+- [ ] Bad Bunny – NUEVAYoL
+- [ ] Bad Bunny – EoO
+- [ ] Karol G – Bichota
+- [ ] Karol G & Shakira – TQG
+- [ ] Karol G & Peso Pluma – QLONA
+- [ ] Karol G – Amargura
+- [ ] Karol G & Becky G – MAMIII
+- [ ] Maluma – Hawái
+- [ ] J Balvin & Skrillex – In Da Getto
+- [ ] Rauw Alejandro & Chencho Corleone – Desesperados
+- [ ] Rauw Alejandro & Camilo – Tattoo (Remix)
+- [ ] Rosalía & Rauw Alejandro – Beso
+- [ ] Rosalía – Saoko
+- [ ] Feid – Normal
+- [ ] Feid & Young Miko – Classy 101
+- [ ] Feid – Feliz Cumpleaños Ferxxo
+- [ ] Feid & ATL Jacob – Luna
+- [ ] Ryan Castro – Jordan
+- [ ] Myke Towers – LALA
+- [ ] Quevedo – Columbia
+- [ ] FloyyMenor & Cris MJ – Gata Only
+- [ ] Cris MJ – Una Noche en Medellín
+- [ ] Tainy, Bad Bunny & Julieta Venegas – Lo Siento BB:/
+- [ ] El Alfa ft. Busta Rhymes, Anitta, Wisin & CJ – La Mamá de la Mamá
+- [ ] Manuel Turizo – La Bachata

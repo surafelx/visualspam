@@ -5270,6 +5270,773 @@ window.CATALOG = [
 "category": "Everyone"
 },
 {
+"name": "Daddy Yankee – Rompe",
+"artist": "Daddy Yankee",
+"titles": [
+"Rompe"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daddy Yankee – Lo Que Pasó, Pasó",
+"artist": "Daddy Yankee",
+"titles": [
+"Lo Que Pasó, Pasó"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daddy Yankee – Ella Me Levantó",
+"artist": "Daddy Yankee",
+"titles": [
+"Ella Me Levantó"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daddy Yankee – Llamado de Emergencia",
+"artist": "Daddy Yankee",
+"titles": [
+"Llamado de Emergencia"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Don Omar – Dile",
+"artist": "Don Omar",
+"titles": [
+"Dile"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Don Omar – Pobre Diabla",
+"artist": "Don Omar",
+"titles": [
+"Pobre Diabla"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wisin & Yandel – Rakata",
+"artist": "Wisin & Yandel",
+"titles": [
+"Rakata"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wisin & Yandel – Pam Pam",
+"artist": "Wisin & Yandel",
+"titles": [
+"Pam Pam"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wisin & Yandel – Abusadora",
+"artist": "Wisin & Yandel",
+"titles": [
+"Abusadora"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wisin & Yandel – Algo Me Gusta de Ti",
+"artist": "Wisin & Yandel",
+"titles": [
+"Algo Me Gusta de Ti"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wisin & Yandel ft. Jennifer Lopez – Follow the Leader",
+"artist": "Wisin & Yandel ft. Jennifer Lopez",
+"titles": [
+"Follow the Leader"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Tego Calderón – Pa' Que Retozen",
+"artist": "Tego Calderón",
+"titles": [
+"Pa' Que Retozen"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "N.O.R.E. ft. Nina Sky & Daddy Yankee – Oye Mi Canto",
+"artist": "N.O.R.E. ft. Nina Sky & Daddy Yankee",
+"titles": [
+"Oye Mi Canto"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Zion & Lennox ft. Daddy Yankee – Yo Voy",
+"artist": "Zion & Lennox ft. Daddy Yankee",
+"titles": [
+"Yo Voy"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ivy Queen – Quiero Bailar",
+"artist": "Ivy Queen",
+"titles": [
+"Quiero Bailar"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Calle 13 – Atrévete-te-te",
+"artist": "Calle 13",
+"titles": [
+"Atrévete-te-te"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Angel & Khriz – Ven Báilalo",
+"artist": "Angel & Khriz",
+"titles": [
+"Ven Báilalo"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Plan B – Fanática Sensual",
+"artist": "Plan B",
+"titles": [
+"Fanática Sensual"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Plan B – Candy",
+"artist": "Plan B",
+"titles": [
+"Candy"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "RKM & Ken-Y – Down",
+"artist": "RKM & Ken-Y",
+"titles": [
+"Down"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "J Balvin – Ginza",
+"artist": "J Balvin",
+"titles": [
+"Ginza"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "J Balvin ft. Farruko – 6 AM",
+"artist": "J Balvin ft. Farruko",
+"titles": [
+"6 AM"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "J Balvin – Ay Vamos",
+"artist": "J Balvin",
+"titles": [
+"Ay Vamos"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "J Balvin ft. Pharrell, BIA & Sky – Safari",
+"artist": "J Balvin ft. Pharrell, BIA & Sky",
+"titles": [
+"Safari"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "J Balvin – Reggaetón",
+"artist": "J Balvin",
+"titles": [
+"Reggaetón"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nicky Jam – Travesuras",
+"artist": "Nicky Jam",
+"titles": [
+"Travesuras"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nicky Jam – Hasta el Amanecer",
+"artist": "Nicky Jam",
+"titles": [
+"Hasta el Amanecer"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nicky Jam & J Balvin – X (Equis)",
+"artist": "Nicky Jam & J Balvin",
+"titles": [
+"X"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Maluma – Felices los 4",
+"artist": "Maluma",
+"titles": [
+"Felices los 4"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Maluma – Borró Cassette",
+"artist": "Maluma",
+"titles": [
+"Borró Cassette"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Maluma – Corazón",
+"artist": "Maluma",
+"titles": [
+"Corazón"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shakira & Maluma – Clandestino",
+"artist": "Shakira & Maluma",
+"titles": [
+"Clandestino"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daddy Yankee – Shaky Shaky",
+"artist": "Daddy Yankee",
+"titles": [
+"Shaky Shaky"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Daddy Yankee & Ozuna – La Rompe Corazones",
+"artist": "Daddy Yankee & Ozuna",
+"titles": [
+"La Rompe Corazones"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ozuna – Se Preparó",
+"artist": "Ozuna",
+"titles": [
+"Se Preparó"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ozuna – Baila Baila Baila",
+"artist": "Ozuna",
+"titles": [
+"Baila Baila Baila"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Natti Natasha & Ozuna – Criminal",
+"artist": "Natti Natasha & Ozuna",
+"titles": [
+"Criminal"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nio García, Casper Mágico, Bad Bunny, Darell, Ozuna & Nicky Jam – Te Boté (Remix)",
+"artist": "Nio García, Casper Mágico, Bad Bunny, Darell, Ozuna & Nicky Jam",
+"titles": [
+"Te Boté",
+"Remix"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Becky G & Bad Bunny – Mayores",
+"artist": "Becky G & Bad Bunny",
+"titles": [
+"Mayores"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Becky G & Natti Natasha – Sin Pijama",
+"artist": "Becky G & Natti Natasha",
+"titles": [
+"Sin Pijama"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Karol G – Mi Cama",
+"artist": "Karol G",
+"titles": [
+"Mi Cama"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny ft. Drake – MIA",
+"artist": "Bad Bunny ft. Drake",
+"titles": [
+"MIA"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny – Callaíta",
+"artist": "Bad Bunny",
+"titles": [
+"Callaíta"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Anuel AA, Daddy Yankee, Karol G, Ozuna & J Balvin – China",
+"artist": "Anuel AA, Daddy Yankee, Karol G, Ozuna & J Balvin",
+"titles": [
+"China"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Anuel AA & Karol G – Secreto",
+"artist": "Anuel AA & Karol G",
+"titles": [
+"Secreto"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sech ft. Darell – Otro Trago",
+"artist": "Sech ft. Darell",
+"titles": [
+"Otro Trago"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Lunay, Daddy Yankee & Bad Bunny – Soltera (Remix)",
+"artist": "Lunay, Daddy Yankee & Bad Bunny",
+"titles": [
+"Soltera"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Jhay Cortez, J Balvin & Bad Bunny – No Me Conoce (Remix)",
+"artist": "Jhay Cortez, J Balvin & Bad Bunny",
+"titles": [
+"No Me Conoce"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "CNCO – Reggaetón Lento (Bailemos)",
+"artist": "CNCO",
+"titles": [
+"Reggaetón Lento",
+"Bailemos"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Danny Ocean – Me Rehúso",
+"artist": "Danny Ocean",
+"titles": [
+"Me Rehúso"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wisin ft. Ozuna – Escápate Conmigo",
+"artist": "Wisin ft. Ozuna",
+"titles": [
+"Escápate Conmigo"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Enrique Iglesias ft. Bad Bunny – El Baño",
+"artist": "Enrique Iglesias ft. Bad Bunny",
+"titles": [
+"El Baño"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Joey Montana – Picky",
+"artist": "Joey Montana",
+"titles": [
+"Picky"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Chino & Nacho ft. Daddy Yankee – Andas en Mi Cabeza",
+"artist": "Chino & Nacho ft. Daddy Yankee",
+"titles": [
+"Andas en Mi Cabeza"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny – Yo Perreo Sola",
+"artist": "Bad Bunny",
+"titles": [
+"Yo Perreo Sola"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny, Jowell & Randy & Ñengo Flow – Safaera",
+"artist": "Bad Bunny, Jowell & Randy & Ñengo Flow",
+"titles": [
+"Safaera"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny – Efecto",
+"artist": "Bad Bunny",
+"titles": [
+"Efecto"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny – Moscow Mule",
+"artist": "Bad Bunny",
+"titles": [
+"Moscow Mule"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny & Rauw Alejandro – Party",
+"artist": "Bad Bunny & Rauw Alejandro",
+"titles": [
+"Party"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny & Bomba Estéreo – Ojitos Lindos",
+"artist": "Bad Bunny & Bomba Estéreo",
+"titles": [
+"Ojitos Lindos"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny – NUEVAYoL",
+"artist": "Bad Bunny",
+"titles": [
+"NUEVAYoL"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bad Bunny – EoO",
+"artist": "Bad Bunny",
+"titles": [
+"EoO"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Karol G – Bichota",
+"artist": "Karol G",
+"titles": [
+"Bichota"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Karol G & Shakira – TQG",
+"artist": "Karol G & Shakira",
+"titles": [
+"TQG"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Karol G & Peso Pluma – QLONA",
+"artist": "Karol G & Peso Pluma",
+"titles": [
+"QLONA"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Karol G – Amargura",
+"artist": "Karol G",
+"titles": [
+"Amargura"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Karol G & Becky G – MAMIII",
+"artist": "Karol G & Becky G",
+"titles": [
+"MAMIII"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Maluma – Hawái",
+"artist": "Maluma",
+"titles": [
+"Hawái"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "J Balvin & Skrillex – In Da Getto",
+"artist": "J Balvin & Skrillex",
+"titles": [
+"In Da Getto"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rauw Alejandro & Chencho Corleone – Desesperados",
+"artist": "Rauw Alejandro & Chencho Corleone",
+"titles": [
+"Desesperados"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rauw Alejandro & Camilo – Tattoo (Remix)",
+"artist": "Rauw Alejandro & Camilo",
+"titles": [
+"Tattoo"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rosalía & Rauw Alejandro – Beso",
+"artist": "Rosalía & Rauw Alejandro",
+"titles": [
+"Beso"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rosalía – Saoko",
+"artist": "Rosalía",
+"titles": [
+"Saoko"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Feid – Normal",
+"artist": "Feid",
+"titles": [
+"Normal"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Feid & Young Miko – Classy 101",
+"artist": "Feid & Young Miko",
+"titles": [
+"Classy 101"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Feid – Feliz Cumpleaños Ferxxo",
+"artist": "Feid",
+"titles": [
+"Feliz Cumpleaños Ferxxo"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Feid & ATL Jacob – Luna",
+"artist": "Feid & ATL Jacob",
+"titles": [
+"Luna"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ryan Castro – Jordan",
+"artist": "Ryan Castro",
+"titles": [
+"Jordan"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Myke Towers – LALA",
+"artist": "Myke Towers",
+"titles": [
+"LALA"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Quevedo – Columbia",
+"artist": "Quevedo",
+"titles": [
+"Columbia"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "FloyyMenor & Cris MJ – Gata Only",
+"artist": "FloyyMenor & Cris MJ",
+"titles": [
+"Gata Only"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Cris MJ – Una Noche en Medellín",
+"artist": "Cris MJ",
+"titles": [
+"Una Noche en Medellín"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Tainy, Bad Bunny & Julieta Venegas – Lo Siento BB:/",
+"artist": "Tainy, Bad Bunny & Julieta Venegas",
+"titles": [
+"Lo Siento BB:/"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "El Alfa ft. Busta Rhymes, Anitta, Wisin & CJ – La Mamá de la Mamá",
+"artist": "El Alfa ft. Busta Rhymes, Anitta, Wisin & CJ",
+"titles": [
+"La Mamá de la Mamá"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Manuel Turizo – La Bachata",
+"artist": "Manuel Turizo",
+"titles": [
+"La Bachata"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
 "name": "Otilia – Bilionera",
 "artist": "Otilia",
 "titles": [
