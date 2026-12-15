@@ -334,6 +334,321 @@ window.CATALOG = [
 "category": "Everyone"
 },
 {
+"name": "Ricky Martin – The Cup of Life",
+"artist": "Ricky Martin",
+"titles": [
+"The Cup of Life"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shakira ft. Carlinhos Brown – La La La (Brazil 2014)",
+"artist": "Shakira ft. Carlinhos Brown",
+"titles": [
+"La La La"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Pitbull ft. Jennifer Lopez & Claudia Leitte – We Are One (Ole Ola)",
+"artist": "Pitbull ft. Jennifer Lopez & Claudia Leitte",
+"titles": [
+"We Are One"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Pitbull ft. Chris Brown – International Love",
+"artist": "Pitbull ft. Chris Brown",
+"titles": [
+"International Love"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Flo Rida – Club Can't Handle Me",
+"artist": "Flo Rida",
+"titles": [
+"Club Can't Handle Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Katy Perry – Firework",
+"artist": "Katy Perry",
+"titles": [
+"Firework"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sia ft. Sean Paul – Cheap Thrills",
+"artist": "Sia ft. Sean Paul",
+"titles": [
+"Cheap Thrills"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Clean Bandit ft. Sean Paul & Anne-Marie – Rockabye",
+"artist": "Clean Bandit ft. Sean Paul & Anne-Marie",
+"titles": [
+"Rockabye"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Jason Derulo ft. 2 Chainz – Talk Dirty",
+"artist": "Jason Derulo ft. 2 Chainz",
+"titles": [
+"Talk Dirty"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shaggy – Boombastic",
+"artist": "Shaggy",
+"titles": [
+"Boombastic"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shaggy – It Wasn't Me",
+"artist": "Shaggy",
+"titles": [
+"It Wasn't Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bob Marley & The Wailers – Could You Be Loved",
+"artist": "Bob Marley & The Wailers",
+"titles": [
+"Could You Be Loved"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sean Kingston – Beautiful Girls",
+"artist": "Sean Kingston",
+"titles": [
+"Beautiful Girls"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Akon – Don't Matter",
+"artist": "Akon",
+"titles": [
+"Don't Matter"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nelly – Hot in Herre",
+"artist": "Nelly",
+"titles": [
+"Hot in Herre"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Missy Elliott – Get Ur Freak On",
+"artist": "Missy Elliott",
+"titles": [
+"Get Ur Freak On"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Destiny's Child – Survivor",
+"artist": "Destiny's Child",
+"titles": [
+"Survivor"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "David Guetta ft. Kid Cudi – Memories",
+"artist": "David Guetta ft. Kid Cudi",
+"titles": [
+"Memories"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "David Guetta ft. Nicki Minaj & Flo Rida – Where Them Girls At",
+"artist": "David Guetta ft. Nicki Minaj & Flo Rida",
+"titles": [
+"Where Them Girls At"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Martin Garrix – Animals",
+"artist": "Martin Garrix",
+"titles": [
+"Animals"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Gala – Freed from Desire",
+"artist": "Gala",
+"titles": [
+"Freed from Desire"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Bee Gees – Stayin' Alive",
+"artist": "Bee Gees",
+"titles": [
+"Stayin' Alive"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Queen – Don't Stop Me Now",
+"artist": "Queen",
+"titles": [
+"Don't Stop Me Now"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Boney M. – Rasputin",
+"artist": "Boney M.",
+"titles": [
+"Rasputin"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Boney M. – Daddy Cool",
+"artist": "Boney M.",
+"titles": [
+"Daddy Cool"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Gloria Gaynor – I Will Survive",
+"artist": "Gloria Gaynor",
+"titles": [
+"I Will Survive"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Village People – Y.M.C.A.",
+"artist": "Village People",
+"titles": [
+"Y.M.C.A."
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Kaoma – Lambada",
+"artist": "Kaoma",
+"titles": [
+"Lambada"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Las Ketchup – The Ketchup Song (Aserejé)",
+"artist": "Las Ketchup",
+"titles": [
+"The Ketchup Song"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Michel Teló – Ai Se Eu Te Pego",
+"artist": "Michel Teló",
+"titles": [
+"Ai Se Eu Te Pego"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Elvis Crespo – Suavemente",
+"artist": "Elvis Crespo",
+"titles": [
+"Suavemente"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Gente de Zona ft. Marc Anthony – La Gozadera",
+"artist": "Gente de Zona ft. Marc Anthony",
+"titles": [
+"La Gozadera"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Nicky Jam & Enrique Iglesias – El Perdón",
+"artist": "Nicky Jam & Enrique Iglesias",
+"titles": [
+"El Perdón"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shakira ft. Maluma – Chantaje",
+"artist": "Shakira ft. Maluma",
+"titles": [
+"Chantaje"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rosalía & J Balvin – Con Altura",
+"artist": "Rosalía & J Balvin",
+"titles": [
+"Con Altura"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
 "name": "Rema – Calm Down",
 "artist": "Rema",
 "titles": [
@@ -375,7 +690,7 @@ window.CATALOG = [
 "titles": [
 "Love Nwantiti"
 ],
-"yt": "CKAY - LOVE NWANTINTI | OFFICIAL AUDIO",
+"yt": "CKAY - LOVE NWANTINTI / OFFICIAL AUDIO",
 "category": "Africa"
 },
 {
@@ -559,12 +874,498 @@ window.CATALOG = [
 "category": "Africa"
 },
 {
+"name": "Wizkid – Ojuelegba",
+"artist": "Wizkid",
+"titles": [
+"Ojuelegba"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Wizkid – Joro",
+"artist": "Wizkid",
+"titles": [
+"Joro"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Wizkid – Soco",
+"artist": "Wizkid",
+"titles": [
+"Soco"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Davido – If",
+"artist": "Davido",
+"titles": [
+"If"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Davido – Aye",
+"artist": "Davido",
+"titles": [
+"Aye"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Burna Boy – On the Low",
+"artist": "Burna Boy",
+"titles": [
+"On the Low"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Burna Boy – City Boys",
+"artist": "Burna Boy",
+"titles": [
+"City Boys"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Tekno – Pana",
+"artist": "Tekno",
+"titles": [
+"Pana"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Mr Eazi – Leg Over",
+"artist": "Mr Eazi",
+"titles": [
+"Leg Over"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Runtown – Mad Over You",
+"artist": "Runtown",
+"titles": [
+"Mad Over You"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Kizz Daniel – Woju",
+"artist": "Kizz Daniel",
+"titles": [
+"Woju"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Kizz Daniel – Cough (Odo)",
+"artist": "Kizz Daniel",
+"titles": [
+"Cough"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Flavour – Nwa Baby (Ashawo Remix)",
+"artist": "Flavour",
+"titles": [
+"Nwa Baby"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "D'banj – Oliver Twist",
+"artist": "D'banj",
+"titles": [
+"Oliver Twist"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "P-Square – Alingo",
+"artist": "P-Square",
+"titles": [
+"Alingo"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "P-Square – Chop My Money",
+"artist": "P-Square",
+"titles": [
+"Chop My Money"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Fireboy DML & Ed Sheeran – Peru",
+"artist": "Fireboy DML & Ed Sheeran",
+"titles": [
+"Peru"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Joeboy – Sip (Alcohol)",
+"artist": "Joeboy",
+"titles": [
+"Sip"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Oxlade – Ku Lo Sa",
+"artist": "Oxlade",
+"titles": [
+"Ku Lo Sa"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Ayra Starr – Commas",
+"artist": "Ayra Starr",
+"titles": [
+"Commas"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Tiwa Savage – All Over",
+"artist": "Tiwa Savage",
+"titles": [
+"All Over"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Camidoh – Sugarcane (Remix)",
+"artist": "Camidoh",
+"titles": [
+"Sugarcane"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "King Promise – Terminator",
+"artist": "King Promise",
+"titles": [
+"Terminator"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Sarkodie ft. Castro – Adonai",
+"artist": "Sarkodie ft. Castro",
+"titles": [
+"Adonai"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Focalistic & Davido – Ke Star (Remix)",
+"artist": "Focalistic & Davido",
+"titles": [
+"Ke Star"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Kabza De Small & DJ Maphorisa ft. Ami Faku – Asibe Happy",
+"artist": "Kabza De Small & DJ Maphorisa ft. Ami Faku",
+"titles": [
+"Asibe Happy"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "TitoM & Yuppe – Tshwala Bam",
+"artist": "TitoM & Yuppe",
+"titles": [
+"Tshwala Bam"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Sho Madjozi – John Cena",
+"artist": "Sho Madjozi",
+"titles": [
+"John Cena"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Distruction Boyz – Omunye",
+"artist": "Distruction Boyz",
+"titles": [
+"Omunye"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Babes Wodumo – Wololo",
+"artist": "Babes Wodumo",
+"titles": [
+"Wololo"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Mi Casa – Jika",
+"artist": "Mi Casa",
+"titles": [
+"Jika"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Mafikizolo – Ndihamba Nawe",
+"artist": "Mafikizolo",
+"titles": [
+"Ndihamba Nawe"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Yvonne Chaka Chaka – Umqombothi",
+"artist": "Yvonne Chaka Chaka",
+"titles": [
+"Umqombothi"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Miriam Makeba – Pata Pata",
+"artist": "Miriam Makeba",
+"titles": [
+"Pata Pata"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Diamond Platnumz – Jeje",
+"artist": "Diamond Platnumz",
+"titles": [
+"Jeje"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Diamond Platnumz ft. Koffi Olomide – Waah!",
+"artist": "Diamond Platnumz ft. Koffi Olomide",
+"titles": [
+"Waah!"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Harmonize ft. Diamond Platnumz – Kwangwaru",
+"artist": "Harmonize ft. Diamond Platnumz",
+"titles": [
+"Kwangwaru"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Sauti Sol – Suzanna",
+"artist": "Sauti Sol",
+"titles": [
+"Suzanna"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Eddy Kenzo – Sitya Loss",
+"artist": "Eddy Kenzo",
+"titles": [
+"Sitya Loss"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Koffi Olomide – Loi",
+"artist": "Koffi Olomide",
+"titles": [
+"Loi"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Innoss'B – Yo Pe",
+"artist": "Innoss'B",
+"titles": [
+"Yo Pe"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "DJ Arafat – Dosabado",
+"artist": "DJ Arafat",
+"titles": [
+"Dosabado"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Serge Beynaud – Kababléké",
+"artist": "Serge Beynaud",
+"titles": [
+"Kababléké"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Mory Kanté – Yé ké yé ké",
+"artist": "Mory Kanté",
+"titles": [
+"Yé ké yé ké"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Angélique Kidjo – Agolo",
+"artist": "Angélique Kidjo",
+"titles": [
+"Agolo"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Manu Dibango – Soul Makossa",
+"artist": "Manu Dibango",
+"titles": [
+"Soul Makossa"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Teddy Afro – Abebayehosh",
+"artist": "Teddy Afro",
+"titles": [
+"Abebayehosh"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Jacky Gosee – Sela Bey",
+"artist": "Jacky Gosee",
+"titles": [
+"Sela Bey"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Abby Lakew – Yene Habesha",
+"artist": "Abby Lakew",
+"titles": [
+"Yene Habesha"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Mahmoud Ahmed – Ere Mela Mela",
+"artist": "Mahmoud Ahmed",
+"titles": [
+"Ere Mela Mela"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Rophnan – Cherekan",
+"artist": "Rophnan",
+"titles": [
+"Cherekan"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Yared Negu & Millen Hailu – Bira Biro",
+"artist": "Yared Negu & Millen Hailu",
+"titles": [
+"Bira Biro"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Lij Michael – Zaraye Yehun Nege",
+"artist": "Lij Michael",
+"titles": [
+"Zaraye Yehun Nege"
+],
+"yt": "",
+"category": "Africa"
+},
+{
+"name": "Hachalu Hundessa – Maalan Jira",
+"artist": "Hachalu Hundessa",
+"titles": [
+"Maalan Jira"
+],
+"yt": "",
+"category": "Africa"
+},
+{
 "name": "Saad Lamjarred – Lm3allem",
 "artist": "Saad Lamjarred",
 "titles": [
 "Lm3allem"
 ],
-"yt": "Saad Lamjarred - LM3ALLEM (Exclusive Music Video) |  (سعد لمجرد - لمعلم (فيديو كليب حصري",
+"yt": "Saad Lamjarred - LM3ALLEM (Exclusive Music Video) /  (سعد لمجرد - لمعلم (فيديو كليب حصري",
 "category": "Arabic & Maghreb"
 },
 {
@@ -573,7 +1374,7 @@ window.CATALOG = [
 "titles": [
 "Ghaltana"
 ],
-"yt": "Saad Lamjarred - GHALTANA (EXCLUSIVE Music Video) | (سعد لمجرد - غلطانة (فيديو كليب حصري",
+"yt": "Saad Lamjarred - GHALTANA (EXCLUSIVE Music Video) / (سعد لمجرد - غلطانة (فيديو كليب حصري",
 "category": "Arabic & Maghreb"
 },
 {
@@ -600,7 +1401,7 @@ window.CATALOG = [
 "titles": [
 "Mchiti Fiha"
 ],
-"yt": "Hatim Ammor - Mchiti Fiha (Lyrics Video) | (حاتم عمور - مشيتي فيها (مع الكلمات",
+"yt": "Hatim Ammor - Mchiti Fiha (Lyrics Video) / (حاتم عمور - مشيتي فيها (مع الكلمات",
 "category": "Arabic & Maghreb"
 },
 {
@@ -609,7 +1410,7 @@ window.CATALOG = [
 "titles": [
 "Décapotable"
 ],
-"yt": "Zouhair Bahaoui - DÉCAPOTABLE (EXCLUSIVE Music Video) | (زهير البهاوي - دكابوطابل (فيديو كليب حصري",
+"yt": "Zouhair Bahaoui - DÉCAPOTABLE (EXCLUSIVE Music Video) / (زهير البهاوي - دكابوطابل (فيديو كليب حصري",
 "category": "Arabic & Maghreb"
 },
 {
@@ -672,7 +1473,7 @@ window.CATALOG = [
 "titles": [
 "Didi"
 ],
-"yt": "Khaled - Didi | High Quality Audio | Khaled",
+"yt": "Khaled - Didi / High Quality Audio / Khaled",
 "category": "Arabic & Maghreb"
 },
 {
@@ -718,6 +1519,213 @@ window.CATALOG = [
 "Bent El Geran"
 ],
 "yt": "مهرجان بنت الجيران \" بهوايا انتي قاعده معايا \" حسن شاكوش و عمر كمال - توزيع اسلام ساسو",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Khaled – Aïcha",
+"artist": "Khaled",
+"titles": [
+"Aïcha"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Saad Lamjarred – Enty",
+"artist": "Saad Lamjarred",
+"titles": [
+"Enty"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Saad Lamjarred – Casablanca",
+"artist": "Saad Lamjarred",
+"titles": [
+"Casablanca"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Zouhair Bahaoui, TiiwTiiw & CHK – Hasta Luego",
+"artist": "Zouhair Bahaoui, TiiwTiiw & CHK",
+"titles": [
+"Hasta Luego"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "TiiwTiiw ft. Blanka & Sky – Te Amo",
+"artist": "TiiwTiiw ft. Blanka & Sky",
+"titles": [
+"Te Amo"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Aymane Serhani – Hayat",
+"artist": "Aymane Serhani",
+"titles": [
+"Hayat"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Soolking – Dalida",
+"artist": "Soolking",
+"titles": [
+"Dalida"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Soolking – Suavemente",
+"artist": "Soolking",
+"titles": [
+"Suavemente"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "L'Algérino – Les Menottes (Tching Tchang Tchong)",
+"artist": "L'Algérino",
+"titles": [
+"Les Menottes"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Aya Nakamura – Pookie",
+"artist": "Aya Nakamura",
+"titles": [
+"Pookie"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Aya Nakamura – Copines",
+"artist": "Aya Nakamura",
+"titles": [
+"Copines"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Dystinct ft. MHD – Tek Tek",
+"artist": "Dystinct ft. MHD",
+"titles": [
+"Tek Tek"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Amr Diab – Tamally Maak",
+"artist": "Amr Diab",
+"titles": [
+"Tamally Maak"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Amr Diab – El Leila",
+"artist": "Amr Diab",
+"titles": [
+"El Leila"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Nancy Ajram – Ya Tabtab Wa Dallaa",
+"artist": "Nancy Ajram",
+"titles": [
+"Ya Tabtab Wa Dallaa"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Hisham Abbas – Nari Narain",
+"artist": "Hisham Abbas",
+"titles": [
+"Nari Narain"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Fares Karam – El Tannoura",
+"artist": "Fares Karam",
+"titles": [
+"El Tannoura"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Omar Souleyman – Warni Warni",
+"artist": "Omar Souleyman",
+"titles": [
+"Warni Warni"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Mohamed Ramadan – Mafia",
+"artist": "Mohamed Ramadan",
+"titles": [
+"Mafia"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Mohamed Ramadan & Gims – Ya Habibi",
+"artist": "Mohamed Ramadan & Gims",
+"titles": [
+"Ya Habibi"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Wegz – El Bakht",
+"artist": "Wegz",
+"titles": [
+"El Bakht"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Ahmed Saad – El Youm El Helw Dah",
+"artist": "Ahmed Saad",
+"titles": [
+"El Youm El Helw Dah"
+],
+"yt": "",
+"category": "Arabic & Maghreb"
+},
+{
+"name": "Issam Alnajjar – Hadal Ahbek",
+"artist": "Issam Alnajjar",
+"titles": [
+"Hadal Ahbek"
+],
+"yt": "",
 "category": "Arabic & Maghreb"
 },
 {
@@ -816,7 +1824,7 @@ window.CATALOG = [
 "titles": [
 "Tunak Tunak Tun"
 ],
-"yt": "Tunak Tunak Tun Video | Daler Mehndi | Full Song | Daler Mehndi Music",
+"yt": "Tunak Tunak Tun Video / Daler Mehndi / Full Song / Daler Mehndi Music",
 "category": "Bollywood"
 },
 {
@@ -825,7 +1833,7 @@ window.CATALOG = [
 "titles": [
 "Kala Chashma"
 ],
-"yt": "काला चश्मा - सांग वीडियो | बार बार देखों | सिद्धार्थ मल्होत्रा ​​कैटरीना कैफ | बादशाह नेहाक इंदीप",
+"yt": "काला चश्मा - सांग वीडियो / बार बार देखों / सिद्धार्थ मल्होत्रा ​​कैटरीना कैफ / बादशाह नेहाक इंदीप",
 "category": "Bollywood"
 },
 {
@@ -843,7 +1851,7 @@ window.CATALOG = [
 "titles": [
 "Badtameez Dil"
 ],
-"yt": "Badtameez Dil Lyrics - Yeh Jawaani Hai Deewani | Pritam, Benny Dayal, Shefali Alvarez",
+"yt": "Badtameez Dil Lyrics - Yeh Jawaani Hai Deewani / Pritam, Benny Dayal, Shefali Alvarez",
 "category": "Bollywood"
 },
 {
@@ -852,7 +1860,7 @@ window.CATALOG = [
 "titles": [
 "London Thumakda"
 ],
-"yt": "Queen London Thumakda Full Song (Audio) | Amit Trivedi | Kangana Ranaut, Raj Kumar Rao",
+"yt": "Queen London Thumakda Full Song (Audio) / Amit Trivedi / Kangana Ranaut, Raj Kumar Rao",
 "category": "Bollywood"
 },
 {
@@ -861,7 +1869,7 @@ window.CATALOG = [
 "titles": [
 "Naatu Naatu"
 ],
-"yt": "RRR: Naatu Naatu Audio Song | NTR, Ram Charan | M M Keeravaani | SS Rajamouli | Telugu Songs 2021",
+"yt": "RRR: Naatu Naatu Audio Song / NTR, Ram Charan / M M Keeravaani / SS Rajamouli / Telugu Songs 2021",
 "category": "Bollywood"
 },
 {
@@ -871,6 +1879,303 @@ window.CATALOG = [
 "Jai Ho"
 ],
 "yt": "AR Rahman - Jai Ho [Lyrical Video] - Slumdog Millionaire.",
+"category": "Bollywood"
+},
+{
+"name": "Aryana Sayeed – Gule Seb",
+"artist": "Aryana Sayeed",
+"titles": [
+"Gule Seb"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Ahmad Zahir – Agar Bahar Beyayad",
+"artist": "Ahmad Zahir",
+"titles": [
+"Agar Bahar Beyayad"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Farhad Darya – Salaam Afghanistan",
+"artist": "Farhad Darya",
+"titles": [
+"Salaam Afghanistan"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Mozhdah Jamalzadah – Dokhtare Afghan",
+"artist": "Mozhdah Jamalzadah",
+"titles": [
+"Dokhtare Afghan"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Valy – Delbar",
+"artist": "Valy",
+"titles": [
+"Delbar"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Andy – Che Khoshgel Shodi",
+"artist": "Andy",
+"titles": [
+"Che Khoshgel Shodi"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Sandy – Dokhtar Ahvazi",
+"artist": "Sandy",
+"titles": [
+"Dokhtar Ahvazi"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Black Cats – Pooneh",
+"artist": "Black Cats",
+"titles": [
+"Pooneh"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Googoosh – Man Amadeam",
+"artist": "Googoosh",
+"titles": [
+"Man Amadeam"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Sasy – Tehran Tokyo",
+"artist": "Sasy",
+"titles": [
+"Tehran Tokyo"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Arash ft. Snoop Dogg – OMG",
+"artist": "Arash ft. Snoop Dogg",
+"titles": [
+"OMG"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Ali Sethi & Shae Gill – Pasoori",
+"artist": "Ali Sethi & Shae Gill",
+"titles": [
+"Pasoori"
+],
+"yt": "",
+"category": "Afghan & Persian"
+},
+{
+"name": "Gallan Goodiyaan (from Dil Dhadakne Do)",
+"artist": "",
+"titles": [
+"Gallan Goodiyaan"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Balam Pichkari (from Yeh Jawaani Hai Deewani)",
+"artist": "",
+"titles": [
+"Balam Pichkari"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Lungi Dance (from Chennai Express)",
+"artist": "",
+"titles": [
+"Lungi Dance"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Desi Girl (from Dostana)",
+"artist": "",
+"titles": [
+"Desi Girl"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Jhoome Jo Pathaan (from Pathaan)",
+"artist": "",
+"titles": [
+"Jhoome Jo Pathaan"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Ghungroo (from War)",
+"artist": "",
+"titles": [
+"Ghungroo"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "The Breakup Song (from Ae Dil Hai Mushkil)",
+"artist": "",
+"titles": [
+"The Breakup Song"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Nagada Sang Dhol (from Ram-Leela)",
+"artist": "",
+"titles": [
+"Nagada Sang Dhol"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Kajra Re (from Bunty Aur Babli)",
+"artist": "",
+"titles": [
+"Kajra Re"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Sheila Ki Jawani (from Tees Maar Khan)",
+"artist": "",
+"titles": [
+"Sheila Ki Jawani"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Chaiyya Chaiyya (from Dil Se)",
+"artist": "",
+"titles": [
+"Chaiyya Chaiyya"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Mauja Hi Mauja (from Jab We Met)",
+"artist": "",
+"titles": [
+"Mauja Hi Mauja"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "What Jhumka (from Rocky Aur Rani Kii Prem Kahaani)",
+"artist": "",
+"titles": [
+"What Jhumka"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Zingaat (from Sairat)",
+"artist": "",
+"titles": [
+"Zingaat"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Tesher & Jason Derulo – Jalebi Baby",
+"artist": "Tesher & Jason Derulo",
+"titles": [
+"Jalebi Baby"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "AP Dhillon – Brown Munde",
+"artist": "AP Dhillon",
+"titles": [
+"Brown Munde"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Diljit Dosanjh – Born to Shine",
+"artist": "Diljit Dosanjh",
+"titles": [
+"Born to Shine"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Imran Khan – Amplifier",
+"artist": "Imran Khan",
+"titles": [
+"Amplifier"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Guru Randhawa – High Rated Gabru",
+"artist": "Guru Randhawa",
+"titles": [
+"High Rated Gabru"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Yo Yo Honey Singh – Brown Rang",
+"artist": "Yo Yo Honey Singh",
+"titles": [
+"Brown Rang"
+],
+"yt": "",
+"category": "Bollywood"
+},
+{
+"name": "Harrdy Sandhu – Bijlee Bijlee",
+"artist": "Harrdy Sandhu",
+"titles": [
+"Bijlee Bijlee"
+],
+"yt": "",
 "category": "Bollywood"
 },
 {
@@ -1001,6 +2306,314 @@ window.CATALOG = [
 "category": "East Asia"
 },
 {
+"name": "周杰伦 Jay Chou – 霍元甲",
+"artist": "周杰伦 Jay Chou",
+"titles": [
+"霍元甲"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "周杰伦 Jay Chou – Mojito",
+"artist": "周杰伦 Jay Chou",
+"titles": [
+"Mojito"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "蔡依林 Jolin Tsai – 日不落",
+"artist": "蔡依林 Jolin Tsai",
+"titles": [
+"日不落"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "蔡依林 Jolin Tsai – 看我72变",
+"artist": "蔡依林 Jolin Tsai",
+"titles": [
+"看我72变"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "潘玮柏 Will Pan & 张韶涵 Angela Chang – 快乐崇拜",
+"artist": "潘玮柏 Will Pan & 张韶涵 Angela Chang",
+"titles": [
+"快乐崇拜"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "五月天 Mayday – 恋爱ing",
+"artist": "五月天 Mayday",
+"titles": [
+"恋爱ing"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "五月天 Mayday – 离开地球表面",
+"artist": "五月天 Mayday",
+"titles": [
+"离开地球表面"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "S.H.E – Super Star",
+"artist": "S.H.E",
+"titles": [
+"Super Star"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "张惠妹 A-Mei – 三天三夜",
+"artist": "张惠妹 A-Mei",
+"titles": [
+"三天三夜"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "TFBOYS – 青春修炼手册",
+"artist": "TFBOYS",
+"titles": [
+"青春修炼手册"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "凤凰传奇 Phoenix Legend – 自由飞翔",
+"artist": "凤凰传奇 Phoenix Legend",
+"titles": [
+"自由飞翔"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "慕容晓晓 – 爱情买卖",
+"artist": "慕容晓晓",
+"titles": [
+"爱情买卖"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "乌兰图雅 – 套马杆",
+"artist": "乌兰图雅",
+"titles": [
+"套马杆"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "草蜢 Grasshopper – 失恋阵线联盟",
+"artist": "草蜢 Grasshopper",
+"titles": [
+"失恋阵线联盟"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "郭富城 Aaron Kwok – 对你爱不完",
+"artist": "郭富城 Aaron Kwok",
+"titles": [
+"对你爱不完"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "Beyond – 海阔天空",
+"artist": "Beyond",
+"titles": [
+"海阔天空"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "PSY – Gentleman",
+"artist": "PSY",
+"titles": [
+"Gentleman"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "BTS – Butter",
+"artist": "BTS",
+"titles": [
+"Butter"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "BLACKPINK – How You Like That",
+"artist": "BLACKPINK",
+"titles": [
+"How You Like That"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "BLACKPINK – Kill This Love",
+"artist": "BLACKPINK",
+"titles": [
+"Kill This Love"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "BIGBANG – Bang Bang Bang",
+"artist": "BIGBANG",
+"titles": [
+"Bang Bang Bang"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "BIGBANG – Fantastic Baby",
+"artist": "BIGBANG",
+"titles": [
+"Fantastic Baby"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "2NE1 – I Am the Best",
+"artist": "2NE1",
+"titles": [
+"I Am the Best"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "Girls' Generation – Gee",
+"artist": "Girls' Generation",
+"titles": [
+"Gee"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "Wonder Girls – Nobody",
+"artist": "Wonder Girls",
+"titles": [
+"Nobody"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "TWICE – Cheer Up",
+"artist": "TWICE",
+"titles": [
+"Cheer Up"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "Momoland – Bboom Bboom",
+"artist": "Momoland",
+"titles": [
+"Bboom Bboom"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "NewJeans – Super Shy",
+"artist": "NewJeans",
+"titles": [
+"Super Shy"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "Jung Kook ft. Latto – Seven",
+"artist": "Jung Kook ft. Latto",
+"titles": [
+"Seven"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "ROSÉ & Bruno Mars – APT.",
+"artist": "ROSÉ & Bruno Mars",
+"titles": [
+"APT."
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "Pikotaro – PPAP (Pen-Pineapple-Apple-Pen)",
+"artist": "Pikotaro",
+"titles": [
+"PPAP"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "AKB48 – 恋するフォーチュンクッキー (Koisuru Fortune Cookie)",
+"artist": "AKB48",
+"titles": [
+"恋するフォーチュンクッキー",
+"Koisuru Fortune Cookie"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "YOASOBI – アイドル (Idol)",
+"artist": "YOASOBI",
+"titles": [
+"アイドル",
+"Idol"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
+"name": "Creepy Nuts – Bling-Bang-Bang-Born",
+"artist": "Creepy Nuts",
+"titles": [
+"Bling-Bang-Bang-Born"
+],
+"yt": "",
+"category": "East Asia"
+},
+{
 "name": "SeeyA – Chocolata",
 "artist": "SeeyA",
 "titles": [
@@ -1034,6 +2647,141 @@ window.CATALOG = [
 "Boylama"
 ],
 "yt": "Asilbek Amanulloh - Boylama",
+"category": "Central Asia"
+},
+{
+"name": "Yalla – Uchkuduk",
+"artist": "Yalla",
+"titles": [
+"Uchkuduk"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Shahzoda – Hayot ayt",
+"artist": "Shahzoda",
+"titles": [
+"Hayot ayt"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Shohruhxon – Komila qiz",
+"artist": "Shohruhxon",
+"titles": [
+"Komila qiz"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "SAINt JHN – Roses (Imanbek Remix)",
+"artist": "SAINt JHN",
+"titles": [
+"Roses"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Jah Khalib – Медина",
+"artist": "Jah Khalib",
+"titles": [
+"Медина"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Kairat Nurtas – Almaty tuni",
+"artist": "Kairat Nurtas",
+"titles": [
+"Almaty tuni"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Miyagi & Эндшпиль ft. Рем Дигга – I Got Love",
+"artist": "Miyagi & Эндшпиль ft. Рем Дигга",
+"titles": [
+"I Got Love"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Zivert – Life",
+"artist": "Zivert",
+"titles": [
+"Life"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Artik & Asti – Девочка танцуй",
+"artist": "Artik & Asti",
+"titles": [
+"Девочка танцуй"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Руки Вверх – Крошка моя",
+"artist": "Руки Вверх",
+"titles": [
+"Крошка моя"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "t.A.T.u. – Нас не догонят",
+"artist": "t.A.T.u.",
+"titles": [
+"Нас не догонят"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Верка Сердючка – Dancing Lasha Tumbai",
+"artist": "Верка Сердючка",
+"titles": [
+"Dancing Lasha Tumbai"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Little Big – Skibidi",
+"artist": "Little Big",
+"titles": [
+"Skibidi"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Serebro – Мама Люба",
+"artist": "Serebro",
+"titles": [
+"Мама Люба"
+],
+"yt": "",
+"category": "Central Asia"
+},
+{
+"name": "Дискотека Авария – Малинки",
+"artist": "Дискотека Авария",
+"titles": [
+"Малинки"
+],
+"yt": "",
 "category": "Central Asia"
 },
 {

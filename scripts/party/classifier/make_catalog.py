@@ -15,9 +15,11 @@ SECTION_TO_CATEGORY = {
     "Afghanistan, Persian pop and Bollywood": "Afghan & Persian",
     "China and East Asia": "East Asia",
     "Uzbekistan": "Central Asia",
+    "Central Asia and Russian-language hits": "Central Asia",
 }
 BOLLYWOOD = ("Panjabi MC", "Daler Mehndi", "Kala Chashma", "Chammak Challo",
-             "Badtameez Dil", "London Thumakda", "Naatu Naatu", "A.R. Rahman")
+             "Badtameez Dil", "London Thumakda", "Naatu Naatu", "A.R. Rahman",
+             "Gallan Goodiyaan", "Balam Pichkari", "Lungi Dance", "Desi Girl", "Jhoome Jo Pathaan", "Ghungroo", "The Breakup Song", "Nagada Sang Dhol", "Kajra Re", "Sheila Ki Jawani", "Chaiyya Chaiyya", "Mauja Hi Mauja", "What Jhumka", "Zingaat", "Tesher & Jason Derulo", "AP Dhillon", "Diljit Dosanjh", "Imran Khan", "Guru Randhawa", "Yo Yo Honey Singh", "Harrdy Sandhu")
 RECATEGORISE = {"SeeyA – Chocolata": "Balkan & Turkish", "Valy – Let's Dance": "Afghan & Persian"}
 
 EXTRA = """

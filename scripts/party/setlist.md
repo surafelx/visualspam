@@ -38,6 +38,41 @@
 - [ ] Edward Maya & Vika Jigulina – Stereo Love
 - [ ] Alexandra Stan – Mr. Saxobeat
 - [ ] Los del Río – Macarena (Bayside Boys Remix)
+- [ ] Ricky Martin – The Cup of Life
+- [ ] Shakira ft. Carlinhos Brown – La La La (Brazil 2014)
+- [ ] Pitbull ft. Jennifer Lopez & Claudia Leitte – We Are One (Ole Ola)
+- [ ] Pitbull ft. Chris Brown – International Love
+- [ ] Flo Rida – Club Can't Handle Me
+- [ ] Katy Perry – Firework
+- [ ] Sia ft. Sean Paul – Cheap Thrills
+- [ ] Clean Bandit ft. Sean Paul & Anne-Marie – Rockabye
+- [ ] Jason Derulo ft. 2 Chainz – Talk Dirty
+- [ ] Shaggy – Boombastic
+- [ ] Shaggy – It Wasn't Me
+- [ ] Bob Marley & The Wailers – Could You Be Loved
+- [ ] Sean Kingston – Beautiful Girls
+- [ ] Akon – Don't Matter
+- [ ] Nelly – Hot in Herre
+- [ ] Missy Elliott – Get Ur Freak On
+- [ ] Destiny's Child – Survivor
+- [ ] David Guetta ft. Kid Cudi – Memories
+- [ ] David Guetta ft. Nicki Minaj & Flo Rida – Where Them Girls At
+- [ ] Martin Garrix – Animals
+- [ ] Gala – Freed from Desire
+- [ ] Bee Gees – Stayin' Alive
+- [ ] Queen – Don't Stop Me Now
+- [ ] Boney M. – Rasputin
+- [ ] Boney M. – Daddy Cool
+- [ ] Gloria Gaynor – I Will Survive
+- [ ] Village People – Y.M.C.A.
+- [ ] Kaoma – Lambada
+- [ ] Las Ketchup – The Ketchup Song (Aserejé)
+- [ ] Michel Teló – Ai Se Eu Te Pego
+- [ ] Elvis Crespo – Suavemente
+- [ ] Gente de Zona ft. Marc Anthony – La Gozadera
+- [ ] Nicky Jam & Enrique Iglesias – El Perdón
+- [ ] Shakira ft. Maluma – Chantaje
+- [ ] Rosalía & J Balvin – Con Altura
 
 ## Africa: afrobeats, amapiano, classics
 - [ ] Rema – Calm Down
@@ -65,6 +100,60 @@
 - [ ] Fally Ipupa – Eloko Oyo
 - [ ] Awilo Longomba – Karolina
 - [ ] Teddy Afro – Tikur Sew
+- [ ] Wizkid – Ojuelegba
+- [ ] Wizkid – Joro
+- [ ] Wizkid – Soco
+- [ ] Davido – If
+- [ ] Davido – Aye
+- [ ] Burna Boy – On the Low
+- [ ] Burna Boy – City Boys
+- [ ] Tekno – Pana
+- [ ] Mr Eazi – Leg Over
+- [ ] Runtown – Mad Over You
+- [ ] Kizz Daniel – Woju
+- [ ] Kizz Daniel – Cough (Odo)
+- [ ] Flavour – Nwa Baby (Ashawo Remix)
+- [ ] D'banj – Oliver Twist
+- [ ] P-Square – Alingo
+- [ ] P-Square – Chop My Money
+- [ ] Fireboy DML & Ed Sheeran – Peru
+- [ ] Joeboy – Sip (Alcohol)
+- [ ] Oxlade – Ku Lo Sa
+- [ ] Ayra Starr – Commas
+- [ ] Tiwa Savage – All Over
+- [ ] Camidoh – Sugarcane (Remix)
+- [ ] King Promise – Terminator
+- [ ] Sarkodie ft. Castro – Adonai
+- [ ] Focalistic & Davido – Ke Star (Remix)
+- [ ] Kabza De Small & DJ Maphorisa ft. Ami Faku – Asibe Happy
+- [ ] TitoM & Yuppe – Tshwala Bam
+- [ ] Sho Madjozi – John Cena
+- [ ] Distruction Boyz – Omunye
+- [ ] Babes Wodumo – Wololo
+- [ ] Mi Casa – Jika
+- [ ] Mafikizolo – Ndihamba Nawe
+- [ ] Yvonne Chaka Chaka – Umqombothi
+- [ ] Miriam Makeba – Pata Pata
+- [ ] Diamond Platnumz – Jeje
+- [ ] Diamond Platnumz ft. Koffi Olomide – Waah!
+- [ ] Harmonize ft. Diamond Platnumz – Kwangwaru
+- [ ] Sauti Sol – Suzanna
+- [ ] Eddy Kenzo – Sitya Loss
+- [ ] Koffi Olomide – Loi
+- [ ] Innoss'B – Yo Pe
+- [ ] DJ Arafat – Dosabado
+- [ ] Serge Beynaud – Kababléké
+- [ ] Mory Kanté – Yé ké yé ké
+- [ ] Angélique Kidjo – Agolo
+- [ ] Manu Dibango – Soul Makossa
+- [ ] Teddy Afro – Abebayehosh
+- [ ] Jacky Gosee – Sela Bey
+- [ ] Abby Lakew – Yene Habesha
+- [ ] Mahmoud Ahmed – Ere Mela Mela
+- [ ] Rophnan – Cherekan
+- [ ] Yared Negu & Millen Hailu – Bira Biro
+- [ ] Lij Michael – Zaraye Yehun Nege
+- [ ] Hachalu Hundessa – Maalan Jira
 
 ## Morocco, the Maghreb and Arabic pop
 - [ ] Saad Lamjarred – Lm3allem
@@ -85,6 +174,29 @@
 - [ ] Amr Diab – Nour El Ain
 - [ ] Nancy Ajram – Ah W Noss
 - [ ] Hassan Shakosh & Omar Kamal – Bent El Geran
+- [ ] Khaled – Aïcha
+- [ ] Saad Lamjarred – Enty
+- [ ] Saad Lamjarred – Casablanca
+- [ ] Zouhair Bahaoui, TiiwTiiw & CHK – Hasta Luego
+- [ ] TiiwTiiw ft. Blanka & Sky – Te Amo
+- [ ] Aymane Serhani – Hayat
+- [ ] Soolking – Dalida
+- [ ] Soolking – Suavemente
+- [ ] L'Algérino – Les Menottes (Tching Tchang Tchong)
+- [ ] Aya Nakamura – Pookie
+- [ ] Aya Nakamura – Copines
+- [ ] Dystinct ft. MHD – Tek Tek
+- [ ] Amr Diab – Tamally Maak
+- [ ] Amr Diab – El Leila
+- [ ] Nancy Ajram – Ya Tabtab Wa Dallaa
+- [ ] Hisham Abbas – Nari Narain
+- [ ] Fares Karam – El Tannoura
+- [ ] Omar Souleyman – Warni Warni
+- [ ] Mohamed Ramadan – Mafia
+- [ ] Mohamed Ramadan & Gims – Ya Habibi
+- [ ] Wegz – El Bakht
+- [ ] Ahmed Saad – El Youm El Helw Dah
+- [ ] Issam Alnajjar – Hadal Ahbek
 
 ## Afghanistan, Persian pop and Bollywood
 - [ ] Aryana Sayeed – Afghan Pesarak
@@ -104,6 +216,39 @@
 - [ ] London Thumakda (from Queen)
 - [ ] Naatu Naatu (from RRR)
 - [ ] A.R. Rahman – Jai Ho
+- [ ] Aryana Sayeed – Gule Seb
+- [ ] Ahmad Zahir – Agar Bahar Beyayad
+- [ ] Farhad Darya – Salaam Afghanistan
+- [ ] Mozhdah Jamalzadah – Dokhtare Afghan
+- [ ] Valy – Delbar
+- [ ] Andy – Che Khoshgel Shodi
+- [ ] Sandy – Dokhtar Ahvazi
+- [ ] Black Cats – Pooneh
+- [ ] Googoosh – Man Amadeam
+- [ ] Sasy – Tehran Tokyo
+- [ ] Arash ft. Snoop Dogg – OMG
+- [ ] Ali Sethi & Shae Gill – Pasoori
+- [ ] Gallan Goodiyaan (from Dil Dhadakne Do)
+- [ ] Balam Pichkari (from Yeh Jawaani Hai Deewani)
+- [ ] Lungi Dance (from Chennai Express)
+- [ ] Desi Girl (from Dostana)
+- [ ] Jhoome Jo Pathaan (from Pathaan)
+- [ ] Ghungroo (from War)
+- [ ] The Breakup Song (from Ae Dil Hai Mushkil)
+- [ ] Nagada Sang Dhol (from Ram-Leela)
+- [ ] Kajra Re (from Bunty Aur Babli)
+- [ ] Sheila Ki Jawani (from Tees Maar Khan)
+- [ ] Chaiyya Chaiyya (from Dil Se)
+- [ ] Mauja Hi Mauja (from Jab We Met)
+- [ ] What Jhumka (from Rocky Aur Rani Kii Prem Kahaani)
+- [ ] Zingaat (from Sairat)
+- [ ] Tesher & Jason Derulo – Jalebi Baby
+- [ ] AP Dhillon – Brown Munde
+- [ ] Diljit Dosanjh – Born to Shine
+- [ ] Imran Khan – Amplifier
+- [ ] Guru Randhawa – High Rated Gabru
+- [ ] Yo Yo Honey Singh – Brown Rang
+- [ ] Harrdy Sandhu – Bijlee Bijlee
 
 ## China and East Asia
 - [ ] 筷子兄弟 Chopstick Brothers – 小苹果 (Little Apple)
@@ -120,9 +265,60 @@
 - [ ] PSY – Gangnam Style
 - [ ] BTS – Dynamite
 - [ ] BLACKPINK – DDU-DU DDU-DU
+- [ ] 周杰伦 Jay Chou – 霍元甲
+- [ ] 周杰伦 Jay Chou – Mojito
+- [ ] 蔡依林 Jolin Tsai – 日不落
+- [ ] 蔡依林 Jolin Tsai – 看我72变
+- [ ] 潘玮柏 Will Pan & 张韶涵 Angela Chang – 快乐崇拜
+- [ ] 五月天 Mayday – 恋爱ing
+- [ ] 五月天 Mayday – 离开地球表面
+- [ ] S.H.E – Super Star
+- [ ] 张惠妹 A-Mei – 三天三夜
+- [ ] TFBOYS – 青春修炼手册
+- [ ] 凤凰传奇 Phoenix Legend – 自由飞翔
+- [ ] 慕容晓晓 – 爱情买卖
+- [ ] 乌兰图雅 – 套马杆
+- [ ] 草蜢 Grasshopper – 失恋阵线联盟
+- [ ] 郭富城 Aaron Kwok – 对你爱不完
+- [ ] Beyond – 海阔天空
+- [ ] PSY – Gentleman
+- [ ] BTS – Butter
+- [ ] BLACKPINK – How You Like That
+- [ ] BLACKPINK – Kill This Love
+- [ ] BIGBANG – Bang Bang Bang
+- [ ] BIGBANG – Fantastic Baby
+- [ ] 2NE1 – I Am the Best
+- [ ] Girls' Generation – Gee
+- [ ] Wonder Girls – Nobody
+- [ ] TWICE – Cheer Up
+- [ ] Momoland – Bboom Bboom
+- [ ] NewJeans – Super Shy
+- [ ] Jung Kook ft. Latto – Seven
+- [ ] ROSÉ & Bruno Mars – APT.
+- [ ] Pikotaro – PPAP (Pen-Pineapple-Apple-Pen)
+- [ ] AKB48 – 恋するフォーチュンクッキー (Koisuru Fortune Cookie)
+- [ ] YOASOBI – アイドル (Idol)
+- [ ] Creepy Nuts – Bling-Bang-Bang-Born
 
 ## Uzbekistan
 - [ ] SeeyA – Chocolata
 - [ ] Valy – Let's Dance
 - [ ] Ulug'bek Yulchiyev – Mast ayladi
 - [ ] Asilbek Amanulloh – Boylama
+- [ ] Yalla – Uchkuduk
+- [ ] Shahzoda – Hayot ayt
+- [ ] Shohruhxon – Komila qiz
+
+## Central Asia and Russian-language hits
+- [ ] SAINt JHN – Roses (Imanbek Remix)
+- [ ] Jah Khalib – Медина
+- [ ] Kairat Nurtas – Almaty tuni
+- [ ] Miyagi & Эндшпиль ft. Рем Дигга – I Got Love
+- [ ] Zivert – Life
+- [ ] Artik & Asti – Девочка танцуй
+- [ ] Руки Вверх – Крошка моя
+- [ ] t.A.T.u. – Нас не догонят
+- [ ] Верка Сердючка – Dancing Lasha Tumbai
+- [ ] Little Big – Skibidi
+- [ ] Serebro – Мама Люба
+- [ ] Дискотека Авария – Малинки
