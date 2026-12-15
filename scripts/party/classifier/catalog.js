@@ -4793,6 +4793,483 @@ window.CATALOG = [
 "category": "Everyone"
 },
 {
+"name": "Sean Paul – Like Glue",
+"artist": "Sean Paul",
+"titles": [
+"Like Glue"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sean Paul – Gimme the Light",
+"artist": "Sean Paul",
+"titles": [
+"Gimme the Light"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sean Paul ft. Sasha – I'm Still in Love with You",
+"artist": "Sean Paul ft. Sasha",
+"titles": [
+"I'm Still in Love with You"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sean Paul ft. Alexis Jordan – Got 2 Luv U",
+"artist": "Sean Paul ft. Alexis Jordan",
+"titles": [
+"Got 2 Luv U"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Beenie Man – Who Am I (Sim Simma)",
+"artist": "Beenie Man",
+"titles": [
+"Who Am I"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Beenie Man ft. Mya – Girls Dem Sugar",
+"artist": "Beenie Man ft. Mya",
+"titles": [
+"Girls Dem Sugar"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Beenie Man – King of the Dancehall",
+"artist": "Beenie Man",
+"titles": [
+"King of the Dancehall"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Beenie Man ft. Ms. Thing – Dude",
+"artist": "Beenie Man ft. Ms. Thing",
+"titles": [
+"Dude"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shaggy ft. Brian & Tony Gold – Hey Sexy Lady",
+"artist": "Shaggy ft. Brian & Tony Gold",
+"titles": [
+"Hey Sexy Lady"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shaggy ft. Rayvon – Angel",
+"artist": "Shaggy ft. Rayvon",
+"titles": [
+"Angel"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Elephant Man – Pon de River, Pon de Bank",
+"artist": "Elephant Man",
+"titles": [
+"Pon de River, Pon de Bank"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Elephant Man – Willie Bounce",
+"artist": "Elephant Man",
+"titles": [
+"Willie Bounce"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Wayne Wonder – No Letting Go",
+"artist": "Wayne Wonder",
+"titles": [
+"No Letting Go"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Mr. Vegas – Heads High",
+"artist": "Mr. Vegas",
+"titles": [
+"Heads High"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sister Nancy – Bam Bam",
+"artist": "Sister Nancy",
+"titles": [
+"Bam Bam"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Dawn Penn – You Don't Love Me (No, No, No)",
+"artist": "Dawn Penn",
+"titles": [
+"You Don't Love Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ini Kamoze – Here Comes the Hotstepper",
+"artist": "Ini Kamoze",
+"titles": [
+"Here Comes the Hotstepper"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shabba Ranks – Mr. Loverman",
+"artist": "Shabba Ranks",
+"titles": [
+"Mr. Loverman"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Damian Marley – Welcome to Jamrock",
+"artist": "Damian Marley",
+"titles": [
+"Welcome to Jamrock"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Cham – Ghetto Story",
+"artist": "Cham",
+"titles": [
+"Ghetto Story"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Tanto Metro & Devonte – Everyone Falls in Love",
+"artist": "Tanto Metro & Devonte",
+"titles": [
+"Everyone Falls in Love"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Gyptian – Hold Yuh",
+"artist": "Gyptian",
+"titles": [
+"Hold Yuh"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Serani – No Games",
+"artist": "Serani",
+"titles": [
+"No Games"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Collie Buddz – Come Around",
+"artist": "Collie Buddz",
+"titles": [
+"Come Around"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Vybz Kartel – Fever",
+"artist": "Vybz Kartel",
+"titles": [
+"Fever"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Vybz Kartel – Clarks",
+"artist": "Vybz Kartel",
+"titles": [
+"Clarks"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Vybz Kartel – Summer Time",
+"artist": "Vybz Kartel",
+"titles": [
+"Summer Time"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Popcaan – Everything Nice",
+"artist": "Popcaan",
+"titles": [
+"Everything Nice"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Konshens – Bruk Off Yuh Back",
+"artist": "Konshens",
+"titles": [
+"Bruk Off Yuh Back"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Konshens – Gal a Bubble",
+"artist": "Konshens",
+"titles": [
+"Gal a Bubble"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Charly Black – Gyal You a Party Animal",
+"artist": "Charly Black",
+"titles": [
+"Gyal You a Party Animal"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Spice – So Mi Like It",
+"artist": "Spice",
+"titles": [
+"So Mi Like It"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Spice, Sean Paul & Shaggy – Go Down Deh",
+"artist": "Spice, Sean Paul & Shaggy",
+"titles": [
+"Go Down Deh"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "RDX – Jump",
+"artist": "RDX",
+"titles": [
+"Jump"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Ding Dong – Flairy",
+"artist": "Ding Dong",
+"titles": [
+"Flairy"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Kranium – Nobody Has to Know",
+"artist": "Kranium",
+"titles": [
+"Nobody Has to Know"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Koffee – Toast",
+"artist": "Koffee",
+"titles": [
+"Toast"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Koffee – W",
+"artist": "Koffee",
+"titles": [
+"W"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Shenseea ft. Tyga – Blessed",
+"artist": "Shenseea ft. Tyga",
+"titles": [
+"Blessed"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Skillibeng – Crocodile Teeth",
+"artist": "Skillibeng",
+"titles": [
+"Crocodile Teeth"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Skillibeng – Whap Whap",
+"artist": "Skillibeng",
+"titles": [
+"Whap Whap"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Byron Messia – Talibans",
+"artist": "Byron Messia",
+"titles": [
+"Talibans"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Stylo G – Touch Down",
+"artist": "Stylo G",
+"titles": [
+"Touch Down"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Stefflon Don ft. French Montana – Hurtin' Me",
+"artist": "Stefflon Don ft. French Montana",
+"titles": [
+"Hurtin' Me"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Rihanna – Rude Boy",
+"artist": "Rihanna",
+"titles": [
+"Rude Boy"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Drake – Controlla",
+"artist": "Drake",
+"titles": [
+"Controlla"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Sean Paul ft. Dua Lipa – No Lie",
+"artist": "Sean Paul ft. Dua Lipa",
+"titles": [
+"No Lie"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Major Lazer – Pon de Floor",
+"artist": "Major Lazer",
+"titles": [
+"Pon de Floor"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Major Lazer ft. Nyla & Fuse ODG – Light It Up (Remix)",
+"artist": "Major Lazer ft. Nyla & Fuse ODG",
+"titles": [
+"Light It Up"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Major Lazer ft. PARTYNEXTDOOR & Nicki Minaj – Run Up",
+"artist": "Major Lazer ft. PARTYNEXTDOOR & Nicki Minaj",
+"titles": [
+"Run Up"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "Tory Lanez – Luv",
+"artist": "Tory Lanez",
+"titles": [
+"Luv"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "French Montana ft. Swae Lee – Unforgettable",
+"artist": "French Montana ft. Swae Lee",
+"titles": [
+"Unforgettable"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
+"name": "OMI – Cheerleader (Felix Jaehn Remix)",
+"artist": "OMI",
+"titles": [
+"Cheerleader"
+],
+"yt": "",
+"category": "Everyone"
+},
+{
 "name": "Otilia – Bilionera",
 "artist": "Otilia",
 "titles": [
@@ -5076,15 +5553,6 @@ window.CATALOG = [
 "artist": "Drake",
 "titles": [
 "Hotline Bling"
-],
-"yt": "",
-"category": "Everyone"
-},
-{
-"name": "Drake – Controlla",
-"artist": "Drake",
-"titles": [
-"Controlla"
 ],
 "yt": "",
 "category": "Everyone"

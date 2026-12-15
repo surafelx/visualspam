@@ -346,3 +346,64 @@ The songs from setlist.md that most of the room will dance to without thinking. 
 - [ ] Victony & Tempoe – Soweto
 - [ ] Lojay & Sarz – Monalisa
 - [ ] Omah Lay – Soso
+
+## Dancehall
+
+**Classics everyone knows**
+- [ ] Sean Paul – Like Glue
+- [ ] Sean Paul – Gimme the Light
+- [ ] Sean Paul ft. Sasha – I'm Still in Love with You
+- [ ] Sean Paul ft. Alexis Jordan – Got 2 Luv U
+- [ ] Beenie Man – Who Am I (Sim Simma)
+- [ ] Beenie Man ft. Mya – Girls Dem Sugar
+- [ ] Beenie Man – King of the Dancehall
+- [ ] Beenie Man ft. Ms. Thing – Dude
+- [ ] Shaggy ft. Brian & Tony Gold – Hey Sexy Lady
+- [ ] Shaggy ft. Rayvon – Angel
+- [ ] Elephant Man – Pon de River, Pon de Bank
+- [ ] Elephant Man – Willie Bounce
+- [ ] Wayne Wonder – No Letting Go
+- [ ] Mr. Vegas – Heads High
+- [ ] Sister Nancy – Bam Bam
+- [ ] Dawn Penn – You Don't Love Me (No, No, No)
+- [ ] Ini Kamoze – Here Comes the Hotstepper
+- [ ] Shabba Ranks – Mr. Loverman
+- [ ] Damian Marley – Welcome to Jamrock
+- [ ] Cham – Ghetto Story
+- [ ] Tanto Metro & Devonte – Everyone Falls in Love
+- [ ] Gyptian – Hold Yuh
+- [ ] Serani – No Games
+- [ ] Collie Buddz – Come Around
+
+**2010s to now**
+- [ ] Vybz Kartel – Fever
+- [ ] Vybz Kartel – Clarks
+- [ ] Vybz Kartel – Summer Time
+- [ ] Popcaan – Everything Nice
+- [ ] Konshens – Bruk Off Yuh Back
+- [ ] Konshens – Gal a Bubble
+- [ ] Charly Black – Gyal You a Party Animal
+- [ ] Spice – So Mi Like It
+- [ ] Spice, Sean Paul & Shaggy – Go Down Deh
+- [ ] RDX – Jump
+- [ ] Ding Dong – Flairy
+- [ ] Kranium – Nobody Has to Know
+- [ ] Koffee – Toast
+- [ ] Koffee – W
+- [ ] Shenseea ft. Tyga – Blessed
+- [ ] Skillibeng – Crocodile Teeth
+- [ ] Skillibeng – Whap Whap
+- [ ] Byron Messia – Talibans
+- [ ] Stylo G – Touch Down
+- [ ] Stefflon Don ft. French Montana – Hurtin' Me
+
+**Dancehall-flavoured pop the room will know**
+- [ ] Rihanna – Rude Boy
+- [ ] Drake – Controlla
+- [ ] Sean Paul ft. Dua Lipa – No Lie
+- [ ] Major Lazer – Pon de Floor
+- [ ] Major Lazer ft. Nyla & Fuse ODG – Light It Up (Remix)
+- [ ] Major Lazer ft. PARTYNEXTDOOR & Nicki Minaj – Run Up
+- [ ] Tory Lanez – Luv
+- [ ] French Montana ft. Swae Lee – Unforgettable
+- [ ] OMI – Cheerleader (Felix Jaehn Remix)
